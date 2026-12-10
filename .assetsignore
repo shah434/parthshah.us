@@ -1,0 +1,13 @@
+# Files that stay local and are never uploaded
+wrangler.jsonc
+.assetsignore
+.wrangler
+.claude
+.DS_Store
+**/.DS_Store
+HANDOFF.md
+PRD.md
+tools
+node_modules
+.git
+.gitignore

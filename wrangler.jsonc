@@ -1,0 +1,12 @@
+{
+  // Static site on Cloudflare Workers (static assets only, no Worker code).
+  // Deploy: npx wrangler deploy
+  "name": "parthshah-site",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "."
+  },
+  "routes": [
+    { "pattern": "parthshah.us", "custom_domain": true }
+  ]
+}
