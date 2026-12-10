@@ -58,12 +58,12 @@ Then open http://localhost:8080.
 | # | Section | `id` | Background | Notes |
 |---|---|---|---|---|
 | — | Header | — | blurred, sticky | Logo "PS", nav (6 links), theme toggle |
-| — | Hero | `#top` | plain | Name + italic title, lede, location, 2 CTAs, headshot, **3 hero cards**. The "How I got here" card has two lines: STUDY (Ohio State → UCLA) and WORK (Dow → Swift → Salesforce) |
+| — | Hero | `#top` | plain | Name + italic title, lede, location, 2 CTAs, headshot, **3 hero cards**. The "How I got here" card has two lines: STUDY (Ohio State · Engineering → UCLA · MBA) and WORK (Dow → Swift → Salesforce) |
 | 01 | Work | `#work` | plain | 4 count-up stats, What I do / How I work, experience timeline, logo row. Work items without a URL are plain text (`.t-plain`) |
 | 02 | Vibe coded apps | `#apps` | alt | 3 cards: **Food Label Check** (In progress, Try it → isitjain.us, Code), **Samta, a faith & food assistant** (Live, Code), **Reps & Recipes** (Live, demo link + click-to-reveal demo password) |
 | 03 | Talks | `#talks` | plain | 4-photo grid + 5 main keynotes. Event line ends with a Salesforce/MuleSoft logo; city pill turns peach as each row scrolls in |
 | — | Kind words | `#words` | — | **Hidden** (commented out in index.html) until there are real quotes |
-| 04 | Story | `#story` | plain | Curiosity opener + 4 paragraphs, scroll-lit word by word; 7 key phrases (`span.key`) turn peach as they light |
+| 04 | Story | `#story` | plain | Curiosity opener + 4 paragraphs, scroll-lit word by word; 6 key phrases (`span.key`) turn peach as they light |
 | 05 | Life off-screen | `#offscreen` | alt | Stand-up, Museums/art/yoga, Giving back (no photo yet). Compact: 4:3 tiles on desktop, list rows on phones |
 | — | Contact | `#contact` | plain | "Let's **build and market** something *together*." + Email / Call or text (revealed only on hover/focus/tap) / LinkedIn / GitHub |
 | — | Footer | — | — | © year (auto) + Back to top |
@@ -274,6 +274,7 @@ What's in place:
 27. **Apps:** three real apps from GitHub (shah434) with screenshots; short one-line blurbs; demo password kept out of the HTML (`DEMO_PASS` in script.js, shown + copied on click).
 28. **Cleanup:** Kind words hidden, dead `#` links removed, GitHub button → github.com/shah434 (also in JSON-LD `sameAs`).
 29. **Tried and rejected:** logos inside the "How I got here" card (wordmarks unreadable at that size). Keep text labels.
+30. **Polish:** career card shows the degree under each school (Ohio State / Engineering, UCLA / MBA), all labels under the dots with more space between the lines; MuleSoft no longer highlighted in the story; stand-up photo background blurred (Apple Vision person mask, background-only blur so there is no halo).
 
 ## 10. Content checklist (still open)
 
