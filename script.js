@@ -307,7 +307,7 @@
   // "name@domain" or phone numbers in the page source don't find them.
   // Leave phone as [] to hide the "Call or text" button.
   var CONTACT = {
-    email: ['shahparth', 'gmail.com'],   // -> shahparth at gmail
+    email: ['hello', 'parthshah.us'],   // -> hello at parthshah.us (Cloudflare Email Routing forwards it)
     phone: []   // removed from the site on purpose
   };
   function contactValue(kind) {

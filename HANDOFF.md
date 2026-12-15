@@ -298,7 +298,7 @@ What's in place:
 - [ ] **Talk videos:** YouTube links with a start time if any keynote recordings are public (they play inline, see §6a).
 - [ ] **Résumé PDF:** save as `Parth-Shah-Resume.pdf` in the site folder and un-comment the two résumé buttons (the phone number is no longer on the site; keep it off the PDF too).
 - [ ] **Samta (faith & food) Try link** if it has its own public number/page.
-- [ ] Optional: hello@parthshah.us via Cloudflare Email Routing instead of showing Gmail.
+- [x] hello@parthshah.us via Cloudflare Email Routing (forwards to the owner's inbox); the site shows only this address.
 
 ## 11. Known gaps and ideas
 
