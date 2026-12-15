@@ -352,7 +352,7 @@ img.ofs-img { display: block; width: 100%; height: auto; object-fit: cover; opac
   .ofs-media, .ofs > .ofs-img { flex: none; width: 6.5rem; aspect-ratio: 1; border-radius: .8rem; }
   .ofs figcaption { font-size: .9rem; }
 }
-.ofs figcaption strong { font-weight: 500; }
+.ofs figcaption strong { font-family: var(--display); font-size: 1.1rem; font-weight: 500; letter-spacing: -0.01em; }
 
 /* ---------- Sections ---------- */
 .section { padding-block: clamp(2.5rem, 5vw, 4rem); border-top: 1px solid var(--line); }
@@ -467,7 +467,7 @@ html.theme-light .logos span { color: rgb(0 0 0 / .45); }
 @media (hover: hover) { .app:hover .app-shot img.shot { translate: -50% -.4rem; } }
 .app-body { padding: 1.25rem 1.4rem 1rem; display: grid; gap: .55rem; flex: 1; align-content: start; }
 .app-top { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
-.app-name { font-size: 1.15rem; font-weight: 500; }
+.app-name { font-family: var(--display); font-size: 1.3rem; font-weight: 500; letter-spacing: -0.01em; }
 .app-status { font-size: .75rem; color: var(--muted); display: inline-flex; align-items: center; gap: .4rem; white-space: nowrap; }
 .app-status::before { content: ""; width: .45rem; height: .45rem; border-radius: 50%; background: var(--muted); }
 .app-status.live::before { background: var(--green); }
