@@ -1,9 +1,9 @@
-/* Self-hosted fonts (latin subset), see /fonts. Inter for text, Bricolage Grotesque for headlines and numbers (also used, upright, for accent words). */
+/* Self-hosted fonts (latin), see /fonts. Inter for text, Satoshi (variable, Fontshare free licence) for headlines and numbers (also used, upright, for accent words). */
 @font-face { font-family: "Inter"; font-style: normal; font-weight: 300 600; font-display: swap; src: url("fonts/inter-latin.woff2") format("woff2"); }
-@font-face { font-family: "Bricolage Grotesque"; font-style: normal; font-weight: 300 600; font-display: swap; src: url("fonts/bricolage-latin.woff2") format("woff2"); }
+@font-face { font-family: "Satoshi"; font-style: normal; font-weight: 300 900; font-display: swap; src: url("fonts/satoshi-variable.woff2") format("woff2"); }
 /* Fallbacks sized to match the web fonts (measured), so text doesn't jump when they load */
 @font-face { font-family: "Inter Fallback"; src: local("Arial"), local("ArialMT"); size-adjust: 106.48%; ascent-override: 91%; descent-override: 22.63%; line-gap-override: 0%; }
-@font-face { font-family: "Bricolage Fallback"; src: local("Arial"), local("ArialMT"); size-adjust: 96.49%; ascent-override: 96.38%; descent-override: 27.98%; line-gap-override: 0%; }
+@font-face { font-family: "Satoshi Fallback"; src: local("Arial"), local("ArialMT"); size-adjust: 100.69%; ascent-override: 100.31%; descent-override: 23.84%; line-gap-override: 9.93%; }
 
 /* ---------- Palette (from michaelpumo.com theme tokens) ---------- */
 :root {
@@ -31,7 +31,7 @@
 
   --font: "Inter", "Inter Fallback", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --italic: var(--display);
-  --display: "Bricolage Grotesque", "Bricolage Fallback", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --display: "Satoshi", "Satoshi Fallback", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
   --gutter: clamp(1.25rem, 4vw, 3rem);
   --max: 72rem;
 }

@@ -16,8 +16,8 @@ A single-page personal site covering experience, results, side projects, talks, 
 | `index.html` | All markup and content (~16 KB) |
 | `styles.css` | All styles: theme tokens, layout, motion, responsive rules (~31 KB) |
 | `script.js` | Progressive enhancements: theme toggle, reveals, count-up, scroll effects, tilt, nav state (~9 KB) |
-| `fonts/` | Self-hosted Inter, Bricolage Grotesque and Instrument Sans italic (variable), latin subset (~122 KB) |
-| `favicon.svg`, `favicon.ico`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png`, `site.webmanifest` | Peach "PS" icon set in Bricolage Grotesque (browser tab, Google, iPhone, Android). Rebuild with `tools/make-icon.py` |
+| `fonts/` | Self-hosted Inter, Satoshi and Instrument Sans italic (variable), latin subset (~122 KB) |
+| `favicon.svg`, `favicon.ico`, `apple-touch-icon.png`, `icon-192.png`, `icon-512.png`, `site.webmanifest` | Peach "PS" icon set in Satoshi (browser tab, Google, iPhone, Android). Rebuild with `tools/make-icon.py` |
 | `og.jpg` | 1200×630 social share image (name + "Work, talks & things I build") |
 | `tools/optimize-images.py` | Turns a photo into AVIF/WebP/JPEG in two sizes under `images/`, strips GPS/metadata, prints the `<picture>` HTML |
 | `tools/make-icon.py` | Builds the icon set from the site font (needs Pillow + fontTools + skia-pathops) |
@@ -95,7 +95,7 @@ The hero cards link to:
 ### Typography
 
 - **Inter** (variable, 300–600): all UI and body text (`--font`).
-- **Bricolage Grotesque** (variable weight, optical size fixed at 72): headlines and numbers (`--display`). Kept light on purpose; the owner liked it "but less bold":
+- **Satoshi** (variable weight, optical size fixed at 72): headlines and numbers (`--display`). Kept light on purpose; the owner liked it "but less bold":
   - the name `.display` at 400, section headings `.h2` and stat numbers at 350
 - **Accent words** (`--italic` now points at `--display`): the peach words in headings are upright Bricolage; colour alone sets them apart. No italics. Tried and rejected Dec 2026: Instrument Sans italic (original), Caveat (handwritten, clashed). A side-by-side comparison lives at `.claude/font-preview.html` (local only).
 - The name is weight 500 and much bigger; `.h2` headings are weight 500.
@@ -257,7 +257,7 @@ What's in place:
 13. **SEO pass:** self-hosted fonts, canonical/OG/Twitter tags, share image, favicon files, ProfilePage/Person JSON-LD, robots.txt and sitemap.xml (§8a).
 14. **Speed + privacy:** metric-matched fallback fonts (no text jump on load), image optimizer script and `<picture>` setup (hero loads first, the rest lazy-load), email/phone moved out of the HTML and revealed on interaction (§8b).
 15. **Resume copy:** page filled from the PMM resume; hero headline kept to 2 lines so the cards still fit at 1280×720.
-16. **Photo, chips, fonts, pill:** headshot added via the optimizer; "Where I help" chips grouped under Product (AI agents, Search, Data, Automation) and PMM (Launches, Positioning, GTM); fonts switched to Inter + Bricolage Grotesque at light weights; pill reworded to a subtle "Exploring what's next" with a static dot (owner wanted it subtle, not "Open to new opportunities").
+16. **Photo, chips, fonts, pill:** headshot added via the optimizer; "Where I help" chips grouped under Product (AI agents, Search, Data, Automation) and PMM (Launches, Positioning, GTM); fonts switched to Inter + Satoshi at light weights; pill reworded to a subtle "Exploring what's next" with a static dot (owner wanted it subtle, not "Open to new opportunities").
 17. **Italic accents, spacing, contact:** accent words switched to Instrument Sans italic; section padding and large margins cut ~40% (owner asked to remove extra spacing); contact briefly rebuilt as large cards, then reverted to the original buttons (owner: "too much space"); email and phone show only on hover, focus or tap, as before. Hero pill removed entirely; "Where I help" hover now just brightens all chips together (the owner disliked several chips lighting up at once).
 18. **Tighter page, smaller photo, bigger cards:** section padding, heading margins, stat boxes, timeline/talk rows, quotes, story paragraphs and footer all tightened again (owner: "remove the extra spaces everywhere"). Contact back to hover-only reveal. Hero photo capped at 18rem desktop / 14rem tablet / 11rem phone (`sizes` updated); desktop hero cards widened 20rem → 23rem and taller (`--card-h` up to 12.5rem), fanned out at 21.5% / 50% / 78.5% so chips are not covered. Still fits the first screen at 1280×720.
 19. **Buttons + LinkedIn:** new `--on-accent` token (black in dark mode, white in light mode) so filled buttons ("Get in touch", "Email me") have white text on blue in light mode. Contact-row outline buttons stay plain and fill with the accent on hover/keyboard focus. The nav "Contact ↗" link and the hero "Get in touch ↗" button now open LinkedIn in a new tab (nav highlighter skips non-`#` links); the bottom contact section is unchanged.
@@ -287,7 +287,7 @@ What's in place:
 
 32. **Stage + polish (Dec 2026):**
     - Stage now sits right under "And the receipts…" (no eyebrow number): heading "All told on the main stage as a product story, 5+ times.", the original 4-photo grid, then a panel with the keynote list and a small outline map (`tools/make-outline.py` prints the path and pin %s). Hover/focus/tap a city in the list or on the map to show its talk title and event. Photos are deliberately not tied to cities.
-    - Nav: Work · Stage · Apps · Story · Life (scrolls sideways on phones). Sections open with a faint pink wash; "And the receipts…" is its own band (`#experience`).
+    - Nav: Work · Apps · Story · Life (Stage is reached from Work) (scrolls sideways on phones). Sections open with a faint pink wash; "And the receipts…" is its own band (`#experience`).
     - Salesforce logo only on the Director role. UCLA logo shows its colours on hover. Samta has a Website link (asksamta.com); app tags updated.
     - Local-only comparison pages live in `.claude/*.html` (never deployed, not committed).
 
