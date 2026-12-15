@@ -29,7 +29,6 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="fonts/instrument-sans-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
   <!-- If you edit this script, update its sha256 hash in _headers (Content-Security-Policy). -->
   <script>
@@ -78,17 +77,21 @@
   <header class="site-header">
     <div class="wrap header-row">
       <a href="#top" class="logo" aria-label="Parth Shah, back to top">PS</a>
+      <span class="nav-sep" aria-hidden="true"></span>
       <nav aria-label="Primary">
         <a href="#work">Work</a>
-        <a href="#apps">Apps</a>
         <a href="#talks">Talks</a>
         <a href="#story">Story</a>
-        <a href="#offscreen">Off-screen</a>
-        <a href="https://www.linkedin.com/in/parth-k-shah" target="_blank" rel="noopener">Contact ↗</a>
       </nav>
-      <button class="theme-toggle" type="button" aria-label="Light theme" aria-pressed="false">
-        <span class="dot" aria-hidden="true"></span>
-      </button>
+      <div class="header-end">
+        <a class="say-hi" href="#contact">Get in touch!</a>
+        <span class="nav-sep" aria-hidden="true"></span>
+        <a class="social" href="https://www.linkedin.com/in/parth-k-shah" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
+        <a class="social" href="https://github.com/shah434" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2 0-.4-.5-1.6.2-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.6.2 2.8.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3"/></svg></a>
+        <button class="theme-toggle" type="button" aria-label="Light theme" aria-pressed="false">
+          <span class="dot" aria-hidden="true"></span>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -98,12 +101,10 @@
       <div class="wrap">
         <div class="hero-grid">
           <div class="hero-text">
-            <h1 class="display split">
-              Parth Shah <span class="muted title-line">AI product marketing</span>
-            </h1>
+            <h1 class="display split">Parth Shah</h1>
             <p class="lede">
-              I take AI agents, data and automation products from zero to revenue, and build the
-              go-to-market engine behind them.
+              AI product marketer with 10 years of taking agents, data and automation products from zero to revenue,
+              and building the go-to-market engine behind them.
             </p>
             <p class="meta">New York City · Director, Product Marketing at Salesforce</p>
             <div class="actions">
@@ -130,36 +131,34 @@
         <nav class="hero-cards" aria-label="Explore">
           <a class="hcard" href="#work">
             <div class="hcard-visual chips" aria-hidden="true">
-              <div class="chip-group"><b>Product</b><span>AI agents</span><span>Search</span><span>Data</span><span>Automation</span></div>
-              <div class="chip-group"><b>PMM</b><span>Launches</span><span>Positioning</span><span>GTM</span></div>
+              <div class="chip-group"><b>Products</b><span>AI agents</span><span>Search</span><span>Data</span><span>Automation</span></div>
+              <div class="chip-group"><b>Marketing</b><span>Launches</span><span>Positioning</span><span>Go-to-market</span></div>
             </div>
             <div class="hcard-foot">
-              <span class="hcard-label"><span data-t="Where I help">Where I help</span></span>
+              <span class="hcard-label"><span data-t="My expertise">My expertise</span></span>
+              <span class="hcard-arrow" aria-hidden="true">→</span>
+            </div>
+          </a>
+          <a class="hcard" href="#receipts">
+            <div class="hcard-visual arc" aria-hidden="true">
+              <span class="arc-line"><span class="arc-fill"></span></span>
+              <div class="arc-stop"><span class="arc-logo a-dow"><img src="images/logos/dow.svg" alt=""></span><b>2011</b><span>Sales</span></div>
+              <div class="arc-stop"><span class="arc-logo a-swift"><img src="images/logos/swift.svg" alt=""></span><b>2014</b><span>Marketing</span></div>
+              <div class="arc-stop now"><span class="arc-logo a-sf"><img src="images/logos/salesforce.svg" alt=""></span><b>2019 – now</b><span>Product marketing</span></div>
+            </div>
+            <div class="hcard-foot">
+              <span class="hcard-label"><span data-t="My experience">My experience</span></span>
               <span class="hcard-arrow" aria-hidden="true">→</span>
             </div>
           </a>
           <a class="hcard" href="#story">
-            <div class="hcard-visual path" aria-hidden="true">
-              <div class="track track-edu">
-                <span class="track-label">Study</span>
-                <div class="line"><span class="node"><span class="stop">Ohio State<span class="stop-note">Engineering</span></span></span><span class="seg"></span><span class="node"><span class="stop">UCLA<span class="stop-note">MBA</span></span></span></div>
-              </div>
-              <div class="track track-work">
-                <span class="track-label">Work</span>
-                <div class="line"><span class="node"><span class="stop">Dow</span></span><span class="seg"></span><span class="node"><span class="stop">Swift</span></span><span class="seg"></span><span class="node now"><span class="stop">Salesforce</span></span></div>
-              </div>
+            <div class="hcard-visual arc arc-2" aria-hidden="true">
+              <span class="arc-line"><span class="arc-fill"></span></span>
+              <div class="arc-stop"><span class="arc-logo a-osu"><img class="osu-d" src="images/logos/ohio-state-athletic-dark.svg" alt=""><img class="osu-l" src="images/logos/ohio-state-athletic.svg" alt=""></span><b>Undergrad</b><span>Chemical Engineering</span></div>
+              <div class="arc-stop now"><span class="arc-logo a-ucla"><img src="images/logos/ucla.svg" alt=""></span><b>Graduate</b><span>MBA</span></div>
             </div>
             <div class="hcard-foot">
-              <span class="hcard-label"><span data-t="How I got here">How I got here</span></span>
-              <span class="hcard-arrow" aria-hidden="true">→</span>
-            </div>
-          </a>
-          <a class="hcard" href="#offscreen">
-            <div class="hcard-visual photos" aria-hidden="true">
-              <span class="ph p1"></span><span class="ph p2"></span><span class="ph p3"></span>
-            </div>
-            <div class="hcard-foot">
-              <span class="hcard-label"><span data-t="Life off-screen">Life off-screen</span></span>
+              <span class="hcard-label"><span data-t="My foundation">My foundation</span></span>
               <span class="hcard-arrow" aria-hidden="true">→</span>
             </div>
           </a>
@@ -170,102 +169,76 @@
     <!-- WORK / EXPERIENCE -->
     <section id="work" class="section">
       <div class="wrap">
-        <p class="eyebrow">01 — Work</p>
-        <h2 class="h2">Results <em>first.</em></h2>
+        <p class="eyebrow">01 — Results</p>
+        <h2 class="h2">Let&rsquo;s talk <em>results.</em></h2>
 
-        <ul class="stats" role="list">
-          <li><span class="stat-num">10</span><span class="stat-label">years in product marketing &amp; GTM</span></li>
-          <li><span class="stat-num">$131M</span><span class="stat-label">pipeline for the automation portfolio</span></li>
-          <li><span class="stat-num">185K+</span><span class="stat-label">users for Agentforce Coworker in 3 months</span></li>
-          <li><span class="stat-num">50+</span><span class="stat-label">AI &amp; data launches</span></li>
-        </ul>
+        <!-- What I do + how I work, in one paragraph -->
+        <p class="intro scroll-lit">For 10 years I&rsquo;ve sharpened one craft: cutting through the noise so products drive pipeline and customers get them fast. <span class="key">My formula is simple: understand the buyer, build the story, launch with product and sales, then measure what worked and turn it into a playbook that scales.</span></p>
 
-        <div class="grid-2">
-          <div>
-            <h3 class="h3">What I do</h3>
-            <p class="body">I lead product marketing for AI agents, search and data at Salesforce. I find the
-            customer, sharpen the story, and build launch and sales motions that repeat, so a new product
-            turns into pipeline instead of a press release.</p>
-          </div>
-          <div>
-            <h3 class="h3">How I work</h3>
-            <ol class="steps">
-              <li><strong>Understand.</strong> Pin down the ICP, the buyer's problem and the competition before writing a word.</li>
-              <li><strong>Build.</strong> Messaging, demos and a launch plan that product, sales, analysts and events all run with.</li>
-              <li><strong>Measure.</strong> Track adoption and pipeline, then turn what worked into a process the next launch reuses.</li>
-            </ol>
-          </div>
+        <!-- Results: three stats, each with a one-line explanation -->
+        <div class="results">
+          <ul class="stats" role="list">
+            <li><span class="stat-num">185K+</span><span class="stat-label"><span class="hl">users</span> in 3 months</span><span class="stat-desc">Agentforce Coworker, Salesforce&rsquo;s autonomous AI teammate.</span></li>
+            <li><span class="stat-num">25+</span><span class="stat-label">AI &amp; data <span class="hl">launches</span></span><span class="stat-desc">From Data Cloud to AI agents, run on a launch process I built.</span></li>
+            <li><span class="stat-num">5</span><span class="stat-label">main-stage <span class="hl">keynotes</span></span><span class="stat-desc">Salesforce World Tour and Dreamforce, with co-founder Parker Harris.</span></li>
+          </ul>
         </div>
 
-        <h3 class="h3 spaced">Experience</h3>
-        <!-- Each role: add or remove <li> items in .t-links (kind tag · title · URL). Put the strongest first:
-             roles with more than 3 links show the first 3 and a "+ N more" button. -->
+        <h3 class="h3 spaced" id="receipts">And the receipts&hellip;</h3>
+        <!-- Each role: one row per launch, newest first (year · name + result · asset chips).
+             Roles with more than 3 rows show the first 3 and a "+ N more" button. -->
         <ul class="timeline" role="list">
           <li>
             <span class="t-date">2025 — Now</span>
             <div>
-              <p class="t-role">Director, Product Marketing · <span class="muted">Salesforce</span></p>
-              <p class="body small">AI agents, search and data. Led the company-wide launch of Agentforce Coworker, Salesforce's flagship AI agent: 185K+ users in 3 months, 21% user-base growth and $20M+ pipeline.</p>
+              <p class="t-role">Director, Product Marketing · <span class="muted">Salesforce</span><img class="role-logo" src="images/logos/salesforce.svg" alt="" loading="lazy" decoding="async"></p>
+              <p class="body small"><span class="t-lead">AI agents, search and data.</span> Led the company-wide launch of Agentforce Coworker, Salesforce’s autonomous AI teammate, along with the data innovations that power context for AI.</p>
               <ul class="t-links" role="list">
-                <li><span class="t-link t-plain"><span class="t-kind">Launch</span><span class="t-name">Agentforce Coworker — zero to 185K+ users in 3 months</span></span></li>
-                <li><span class="t-link t-plain"><span class="t-kind">Keynote</span><span class="t-name">Coworker on stage — 4+ executive keynotes and the earnings call</span></span></li>
+                <li><div class="t-link t-row"><span class="t-kind">2025 — 26</span><div class="t-body"><span class="t-name">Agentforce Coworker — zero to 185K+ users in 3 months</span><span class="t-chips"><a class="t-chip" href="https://www.youtube.com/watch?v=qB9ZVlrClnc" target="_blank" rel="noopener">Keynote <span aria-hidden="true">↗</span></a><a class="t-chip" href="https://www.youtube.com/watch?v=mJZisgD--Hc" target="_blank" rel="noopener">Demo <span aria-hidden="true">↗</span></a><a class="t-chip" href="https://www.salesforce.com/ap/news/press-releases/2026/11/05/sg-salesforces-agentforce-coworker-usage-soars-21x-in-three-months-as-enterprises-delegate-real-work-to-ai/" target="_blank" rel="noopener">Press <span aria-hidden="true">↗</span></a><a class="t-chip" href="https://www.salesforce.com/agentforce/coworker/" target="_blank" rel="noopener">Web <span aria-hidden="true">↗</span></a><a class="t-chip" href="https://admin.salesforce.com/blog/2026/how-do-admins-set-up-agentforce-coworker-in-salesforce-podcast" target="_blank" rel="noopener">Podcast <span aria-hidden="true">↗</span></a></span></div></div></li>
+                <li><div class="t-link t-row"><span class="t-kind">2025 — 26</span><div class="t-body"><span class="t-name">Data 360 — processing unstructured data for AI</span><span class="t-chips"><a class="t-chip" href="https://salesforce.vidyard.com/watch/Ayt3SSMRuV2bNZb9aMNVDT" target="_blank" rel="noopener">Demo <span aria-hidden="true">↗</span></a><a class="t-chip" href="https://developer.salesforce.com/blogs/2025/08/process-unstructured-data-with-document-ai" target="_blank" rel="noopener">Document AI <span aria-hidden="true">↗</span></a><a class="t-chip" href="https://www.salesforce.com/data/5-unstructured-data-activation-strategies/" target="_blank" rel="noopener">Guide <span aria-hidden="true">↗</span></a></span></div></div></li>
               </ul>
             </div>
           </li>
           <li>
             <span class="t-date">2021 — 2025</span>
             <div>
-              <p class="t-role">Senior Manager, Product Marketing · <span class="muted">Salesforce</span></p>
-              <p class="body small">Data, AI, platform and automation. Hired and led the PMM team behind $131M pipeline (2x YoY) and built the launch engine for 50+ AI and data innovations.</p>
+              <p class="t-role">Senior Manager, Product Marketing · <span class="muted">Salesforce</span><img class="role-logo" src="images/logos/salesforce.svg" alt="" loading="lazy" decoding="async"></p>
+              <p class="body small"><span class="t-lead">Data, AI, platform and automation.</span> Hired and led the automation PMM team, then built the launch engine for 25+ AI and data launches.</p>
               <ul class="t-links" role="list">
-                <li><span class="t-link t-plain"><span class="t-kind">Program</span><span class="t-name">Launch engine — 50+ AI &amp; data launches, shipped bi-weekly</span></span></li>
-                <li><span class="t-link t-plain"><span class="t-kind">Team</span><span class="t-name">Automation PMM — $131M pipeline, 2x year over year</span></span></li>
-                <li><span class="t-link t-plain"><span class="t-kind">Launch</span><span class="t-name">GenAI for Developers — 183% over adoption target</span></span></li>
-                <li><span class="t-link t-plain"><span class="t-kind">Launch</span><span class="t-name">Data Cloud — RAG, unstructured data, governance, data lakes</span></span></li>
+                <li><div class="t-link t-row"><span class="t-kind">2024</span><div class="t-body"><span class="t-name">Data Cloud — bringing any data to AI from anywhere</span><span class="t-chips"><a class="t-chip" href="https://www.salesforce.com/news/press-releases/2024/09/17/data-cloud-unstructured-data-announcement/" target="_blank" rel="noopener">Press <span aria-hidden="true">↗</span></a><a class="t-chip" href="https://www.salesforce.com/news/stories/data-cloud-vector-database-availability/" target="_blank" rel="noopener">Vector DB <span aria-hidden="true">↗</span></a><a class="t-chip" href="https://www.salesforce.com/news/press-releases/2024/04/25/zero-copy-partner-network/" target="_blank" rel="noopener">Zero Copy <span aria-hidden="true">↗</span></a><a class="t-chip" href="https://www.salesforce.com/data/zero-copy-partner-network/" target="_blank" rel="noopener">Partners <span aria-hidden="true">↗</span></a></span></div></div></li>
+                <li><div class="t-link t-row"><span class="t-kind">2024</span><div class="t-body"><span class="t-name">Einstein &amp; Agentforce for Developers — 180%+ over adoption target at launch</span><span class="t-chips"><a class="t-chip" href="https://www.salesforce.com/ca/artificial-intelligence/developers/" target="_blank" rel="noopener">Web <span aria-hidden="true">↗</span></a><a class="t-chip" href="https://developer.salesforce.com/blogs/2024/09/introducing-agentforce-for-developers" target="_blank" rel="noopener">Blog <span aria-hidden="true">↗</span></a></span></div></div></li>
+                <li><div class="t-link t-row"><span class="t-kind">2021 — 23</span><div class="t-body"><span class="t-name">MuleSoft Automation</span><span class="t-chips"><a class="t-chip" href="https://salesforce.vidyard.com/watch/T3kQJZMkn9tZkhXiKiaYwd" target="_blank" rel="noopener">Demo <span aria-hidden="true">↗</span></a><a class="t-chip" href="https://blogs.mulesoft.com/automation/automation-for-customer-solutions/" target="_blank" rel="noopener">Blog <span aria-hidden="true">↗</span></a><a class="t-chip" href="https://admin.salesforce.com/blog/2021/6-resources-to-help-you-skill-up-and-utilize-mulesoft-composer" target="_blank" rel="noopener">Admin blog <span aria-hidden="true">↗</span></a></span></div></div></li>
               </ul>
             </div>
           </li>
           <li>
             <span class="t-date">2019 — 2021</span>
             <div>
-              <p class="t-role">Product Marketing Manager · <span class="muted">Salesforce</span></p>
-              <p class="body small">Commerce and MuleSoft integrations. Found cross-product use cases and activated 400+ sellers for $20M+ incremental pipeline.</p>
-              <ul class="t-links" role="list">
-                <li><span class="t-link t-plain"><span class="t-kind">Program</span><span class="t-name">Commerce × MuleSoft — $20M+ incremental pipeline</span></span></li>
-              </ul>
+              <p class="t-role">Product Marketing Manager · <span class="muted">Salesforce</span><img class="role-logo" src="images/logos/salesforce.svg" alt="" loading="lazy" decoding="async"></p>
+              <p class="body small"><span class="t-lead">Commerce and MuleSoft integrations.</span> Found ways to sell Commerce and MuleSoft together, and trained 400+ sellers to pitch them.</p>
             </div>
           </li>
           <li>
             <span class="t-date">2018</span>
             <div>
-              <p class="t-role">Product Manager, MBA Intern · <span class="muted">AT&amp;T · DirecTV</span></p>
-              <p class="body small">Shipped 3 app features to 190K subscribers across iOS, Fire TV and Roku with engineering and QA.</p>
+              <p class="t-role">Product Manager, MBA Intern · <span class="muted">AT&amp;T · DirecTV</span><img class="role-logo role-logo-wide role-logo-mono" src="images/logos/directv.svg" alt="" loading="lazy" decoding="async"></p>
+              <p class="body small">Shipped 3 DirecTV app features to 190K subscribers on iOS, Fire TV and Roku.</p>
             </div>
           </li>
           <li>
             <span class="t-date">2014 — 2017</span>
             <div>
-              <p class="t-role">Head of Marketing · <span class="muted">Swift Education Systems</span></p>
-              <p class="body small">Early-stage edtech. Repositioned the product for a bigger market and moved to consumption pricing: 175% revenue growth and 20% more customers.</p>
+              <p class="t-role">Head of Marketing · <a class="muted co-link" href="https://www.swifteducation.com/" target="_blank" rel="noopener">Swift Education Systems <span aria-hidden="true">↗</span></a><img class="role-logo role-logo-swift" src="images/logos/swift.svg" alt="" loading="lazy" decoding="async"></p>
+              <p class="body small"><span class="t-lead">Early-stage edtech.</span> Repositioned the product for a bigger market and moved to consumption pricing: 175% revenue growth and 20% more customers.</p>
             </div>
           </li>
           <li>
             <span class="t-date">2011 — 2014</span>
             <div>
-              <p class="t-role">Account Executive · <span class="muted">Dow Chemical</span></p>
+              <p class="t-role">Account Executive · <span class="muted">Dow Chemical</span><img class="role-logo role-logo-wide" src="images/logos/dow.svg" alt="" loading="lazy" decoding="async"></p>
               <p class="body small">Managed a $32M portfolio and won 5 new clients worth $20M.</p>
             </div>
           </li>
-        </ul>
-
-        <ul class="logos" aria-label="Companies and schools">
-          <li class="logo-sf"><img src="images/logos/salesforce.svg" alt="Salesforce" loading="lazy" decoding="async"></li>
-          <li class="logo-mule"><img src="images/logos/mulesoft.svg" alt="MuleSoft" loading="lazy" decoding="async"><span>MuleSoft</span></li>
-          <li class="logo-att"><img src="images/logos/att.svg" alt="AT&amp;T" loading="lazy" decoding="async"></li>
-          <li class="logo-dtv"><img src="images/logos/directv.svg" alt="DirecTV" loading="lazy" decoding="async"></li>
-          <li class="logo-dow"><img src="images/logos/dow.svg" alt="Dow" loading="lazy" decoding="async"></li>
-          <li class="logo-ucla"><img src="images/logos/ucla-anderson.svg" alt="UCLA Anderson School of Management" loading="lazy" decoding="async"></li>
-          <li class="logo-osu"><img src="images/logos/ohio-state.svg" alt="The Ohio State University" loading="lazy" decoding="async"></li>
         </ul>
       </div>
     </section>
@@ -273,9 +246,9 @@
     <!-- VIBE CODED APPS -->
     <section id="apps" class="section alt">
       <div class="wrap">
-        <p class="eyebrow">02 — Vibe coded apps</p>
-        <h2 class="h2">Things I <em>vibe coded.</em></h2>
-        <p class="body apps-intro">I love tinkering with new tech. I market AI for a living, so I build with it too.</p>
+        <p class="eyebrow">02 — Builder</p>
+        <h2 class="h2">Because I&rsquo;m a marketer <em>and a builder.</em></h2>
+        <p class="body apps-intro">The best way to understand and market AI is to build with it, so I do.</p>
         <!-- Screenshots sit as a floating chat card on the gradient (.has-shot). Images in images/app-*. -->
         <ul class="apps" role="list">
           <li class="app">
@@ -332,9 +305,9 @@
     <!-- TALKS -->
     <section id="talks" class="section">
       <div class="wrap">
-        <p class="eyebrow">03 — Talks</p>
-        <h2 class="h2">On <em>stage.</em></h2>
-        <p class="body apps-intro">Keynotes at 5 Salesforce events alongside the co-founder and senior executives, for 2.2K+ attendees, on AI agents, data and automation.</p>
+        <p class="eyebrow">03 — Stage</p>
+        <h2 class="h2">It&rsquo;s how I tell the product story <em>on stage.</em></h2>
+        <p class="body apps-intro">Five main-stage keynotes at Salesforce events on AI agents, data and automation, sharing the stage with co-founder Parker Harris and other executives.</p>
         <!-- Stage photos: a large shot, a tall shot and two small ones. Framing per photo is set with object-position in styles.css (.stage-*). -->
         <div class="stage-grid">
           <figure class="stage-shot s-a">
@@ -373,7 +346,7 @@
           <li class="talk">
             <time class="talk-date" datetime="2026-01">Jan 2026</time>
             <div class="talk-main">
-              <h3 class="talk-title">Data 360: the data foundation for AI</h3>
+              <h3 class="talk-title">Giving AI the data it needs with Data 360</h3>
               <p class="talk-event">Main keynote · Salesforce World Tour <img class="talk-logo" src="images/logos/salesforce.svg" alt="" width="273" height="191"></p>
             </div>
             <span class="talk-kind">Toronto</span>
@@ -381,7 +354,7 @@
           <li class="talk">
             <time class="talk-date" datetime="2025-04">Apr 2025</time>
             <div class="talk-main">
-              <h3 class="talk-title">Grounding AI in your data with RAG and Zero Copy</h3>
+              <h3 class="talk-title">Teaching AI your business with Data 360</h3>
               <p class="talk-event">Main keynote · Salesforce World Tour <img class="talk-logo" src="images/logos/salesforce.svg" alt="" width="273" height="191"></p>
             </div>
             <span class="talk-kind">Denver</span>
@@ -389,7 +362,7 @@
           <li class="talk">
             <time class="talk-date" datetime="2024-04">Apr 2024</time>
             <div class="talk-main">
-              <h3 class="talk-title">Grounding AI in your data with RAG and Zero Copy</h3>
+              <h3 class="talk-title">Teaching AI your business with Data 360</h3>
               <p class="talk-event">Main keynote · Salesforce World Tour <img class="talk-logo" src="images/logos/salesforce.svg" alt="" width="273" height="191"></p>
             </div>
             <span class="talk-kind">Washington, DC</span>
@@ -397,7 +370,7 @@
           <li class="talk">
             <time class="talk-date" datetime="2023-12">Dec 2023</time>
             <div class="talk-main">
-              <h3 class="talk-title">Unifying data with Data 360 and Zero Copy, with Parker Harris</h3>
+              <h3 class="talk-title">Bringing all your data together, with Parker Harris</h3>
               <p class="talk-event">Main keynote · Salesforce World Tour <img class="talk-logo" src="images/logos/salesforce.svg" alt="" width="273" height="191"></p>
             </div>
             <span class="talk-kind">New York</span>
@@ -405,7 +378,7 @@
           <li class="talk">
             <time class="talk-date" datetime="2023-09">Sep 2023</time>
             <div class="talk-main">
-              <h3 class="talk-title">Integration and automation</h3>
+              <h3 class="talk-title">Automating workflows and building integrations</h3>
               <p class="talk-event">MuleSoft main keynote · Dreamforce <img class="talk-logo talk-logo-mule" src="images/logos/mulesoft.svg" alt="" width="24" height="24"></p>
             </div>
             <span class="talk-kind">San Francisco</span>
@@ -443,12 +416,12 @@
     <section id="story" class="section">
       <div class="wrap narrow">
         <p class="eyebrow">04 — Story</p>
-        <h2 class="h2">How I <em>got here.</em></h2>
+        <h2 class="h2">How a chemical engineer <em>got here.</em></h2>
         <div class="prose scroll-lit">
           <!-- Phrases in <span class="key"> change to the accent colour as they light up on scroll. -->
           <p>Curiosity is what drives me, and it's behind every turn in this story.</p>
-          <p>I started as a <span class="key">chemical engineer at The Ohio State University</span>, which taught me to break big problems into small ones. That's still how I work. Then I spent three years at <span class="key">Dow Chemical</span>, selling to the C-suite and running a $32M portfolio. That's where I learned that customers buy the story, not the spec sheet.</p>
-          <p>To get into tech, I joined Swift Education Systems, an <span class="key">early-stage edtech startup</span>, to run marketing. I repositioned it for a bigger market and changed how we priced it, and revenue grew 175%.</p>
+          <p>I started as a <span class="key">chemical engineer at The Ohio State University</span>, which taught me to break big problems into small ones. That's still how I work. Then I spent three years at <span class="key">Dow Chemical</span>, selling to the C-suite. That's where I learned that customers buy the story, not the spec sheet.</p>
+          <p>To get into tech, I joined Swift Education Systems, an <span class="key">early-stage edtech startup</span>, to run marketing, and grew revenue by repositioning it for a bigger market.</p>
           <p>An <span class="key">MBA at UCLA Anderson</span> and a product internship at DirecTV pulled me deeper into product. At <span class="key">Salesforce</span> I went from MuleSoft to platform to data and AI, and now I lead marketing for AI agents. What I care about hasn't changed: make the complex obvious, then build a launch process the next team can reuse.</p>
           <p>I also <span class="key">believe in paying it forward</span>. I got here because people invested in me, so I invest in the people around me: elevating their work, opening doors, and helping them get to their next step.</p>
         </div>
@@ -458,8 +431,8 @@
     <!-- LIFE OFF-SCREEN -->
     <section id="offscreen" class="section alt">
       <div class="wrap">
-        <p class="eyebrow">05 — Life off-screen</p>
-        <h2 class="h2">When I'm <em>not working.</em></h2>
+        <p class="eyebrow">05 — Life</p>
+        <h2 class="h2">And my passions when I <em>log off.</em></h2>
         <!-- Photos: 4:5 crops in images/ofs-*. To crossfade a tile between two photos, add a second
              <picture class="ofs-alt"> inside .ofs-media. Reduced-motion visitors see the first one only. -->
         <div class="offscreen-grid">
@@ -481,11 +454,11 @@
                 <img class="ofs-img" src="images/ofs-painting-800.jpg" srcset="images/ofs-painting-400.jpg 400w, images/ofs-painting-800.jpg 800w" sizes="(max-width: 639px) 100vw, 24rem" width="574" height="718" alt="A close-up painting of an eye, painted by Parth Shah" loading="lazy" decoding="async">
               </picture>
             </div>
-            <figcaption><strong>Museums, making art &amp; yoga</strong><span class="muted">Painting when I can, losing an afternoon in a museum, and resetting on the yoga mat.</span></figcaption>
+            <figcaption><strong>Museums, making art &amp; yoga</strong><span class="muted">Painting, museums and yoga: where my creativity recharges.</span></figcaption>
           </figure>
           <figure class="ofs">
             <div class="ofs-img p3" role="img" aria-label="Giving back (photo coming soon)"></div>
-            <figcaption><strong>Giving back</strong><span class="muted">Volunteering at animal shelters and supporting schools and education.</span></figcaption>
+            <figcaption><strong>Giving back</strong><span class="muted">Paying it forward at animal shelters and in schools.</span></figcaption>
           </figure>
         </div>
       </div>
@@ -499,7 +472,6 @@
           <!-- Email and phone are NOT written in this file (spam bots scan HTML for them).
                Set them in CONTACT in script.js. They fill in on hover/focus/tap. -->
           <a class="btn btn-ghost" href="#contact" data-contact="email" data-reveal>Email me</a>
-          <a class="btn btn-ghost" href="#contact" data-contact="phone" data-reveal>Call or text</a>
           <!-- Résumé: add Parth-Shah-Resume.pdf to the site folder, then uncomment.
             <a class="btn btn-ghost" href="/Parth-Shah-Resume.pdf" download type="application/pdf">Résumé (PDF) ↓</a> -->
           <a class="btn btn-ghost" href="https://www.linkedin.com/in/parth-k-shah" rel="noopener">LinkedIn ↗</a>
@@ -512,7 +484,7 @@
 
   <footer class="site-footer">
     <div class="wrap footer-row">
-      <span class="muted">© <span id="year"></span> Parth Shah</span>
+      <span class="muted footer-credit">© <span id="year"></span> Parth Shah<span class="built">Built with Claude and human judgment</span></span>
       <a href="#top" class="muted">Back to top ↑</a>
     </div>
   </footer>

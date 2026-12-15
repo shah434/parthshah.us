@@ -126,18 +126,19 @@
     roles.forEach(function (li) { li.classList.add('in', 'lit'); });
   }
 
-  /* ---------- 10. Scroll-lit story words ---------- */
-  var lit = document.querySelector('.scroll-lit');
-  var litWords = [];
-  if (lit && !calm) {
-    litWords = splitWords(lit, function (word) {
-      var s = document.createElement('span');
-      s.className = 'lw';
-      s.textContent = word;
-      return s;
+  /* ---------- 10. Scroll-lit words (story, Results intro): words light up as you scroll ---------- */
+  var litGroups = [];
+  if (!calm) {
+    document.querySelectorAll('.scroll-lit').forEach(function (el) {
+      var words = splitWords(el, function (word) {
+        var s = document.createElement('span');
+        s.className = 'lw';
+        s.textContent = word;
+        return s;
+      });
+      litGroups.push({ el: el, words: words, count: -1 });
     });
   }
-  var litCount = -1;
 
   /* ---------- Scroll-driven updates (progress bar, timeline line, story) ---------- */
   function clamp01(v) { return v < 0 ? 0 : v > 1 ? 1 : v; }
@@ -156,15 +157,15 @@
       });
     }
 
-    if (litWords.length) {
-      var b = lit.getBoundingClientRect();
+    litGroups.forEach(function (g) {
+      var b = g.el.getBoundingClientRect();
       var prog = clamp01((vh * 0.85 - b.top) / (b.height + vh * 0.35));
-      var n = Math.round(prog * litWords.length);
-      if (n !== litCount) {
-        for (var i = 0; i < litWords.length; i++) litWords[i].classList.toggle('on', i < n);
-        litCount = n;
+      var n = Math.round(prog * g.words.length);
+      if (n !== g.count) {
+        for (var i = 0; i < g.words.length; i++) g.words[i].classList.toggle('on', i < n);
+        g.count = n;
       }
-    }
+    });
   }
   var ticking = false;
   addEventListener('scroll', function () {

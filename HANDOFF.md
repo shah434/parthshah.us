@@ -97,9 +97,9 @@ The hero cards link to:
 - **Inter** (variable, 300–600): all UI and body text (`--font`).
 - **Bricolage Grotesque** (variable weight, optical size fixed at 72): headlines and numbers (`--display`). Kept light on purpose; the owner liked it "but less bold":
   - the name `.display` at 400, section headings `.h2` and stat numbers at 350
-- **Instrument Sans italic** (400, `--italic`): the forward-leaning accents. Hero title line, `<h2>… <em>word.</em></h2>` (accent color), "together" in the contact headline. The owner likes the lean and the coral accent words but not a cursive/script look (Instrument Serif italic was rejected for that).
-  - testimonial quotes at 300
-- All three are **self-hosted** in `/fonts` (`@font-face` at the top of `styles.css`, `display: swap`) and preloaded (~122 KB total). No requests go to Google. Metric-matched Arial fallbacks (`Inter Fallback`, `Bricolage Fallback`, `Italic Fallback`, measured with `size-adjust`/`ascent-override`) keep text the same size before and after the fonts load. Only the latin subset is included.
+- **Accent words** (`--italic` now points at `--display`): the peach words in headings are upright Bricolage; colour alone sets them apart. No italics. Tried and rejected Dec 2026: Instrument Sans italic (original), Caveat (handwritten, clashed). A side-by-side comparison lives at `.claude/font-preview.html` (local only).
+- The name is weight 500 and much bigger; `.h2` headings are weight 500.
+- Both are **self-hosted** in `/fonts` (`@font-face` at the top of `styles.css`, `display: swap`) and preloaded (~122 KB total). No requests go to Google. Metric-matched Arial fallbacks (`Inter Fallback`, `Bricolage Fallback`, `Italic Fallback`, measured with `size-adjust`/`ascent-override`) keep text the same size before and after the fonts load. Only the latin subset is included.
 - Rejected: Geist + Instrument Serif italic (owner disliked it). Other options compared: Inter Tight, Plus Jakarta Sans, Space Grotesk + JetBrains Mono, Fraunces + Inter.
 
 ### Spacing and motion tokens
@@ -276,13 +276,21 @@ What's in place:
 29. **Tried and rejected:** logos inside the "How I got here" card (wordmarks unreadable at that size). Keep text labels.
 30. **Polish:** career card shows the degree under each school (Ohio State / Engineering, UCLA / MBA), all labels under the dots with more space between the lines; MuleSoft no longer highlighted in the story; stand-up photo background blurred (Apple Vision person mask, background-only blur so there is no halo).
 
+31. **Simplify pass (Dec 2026, inspired by hiartem.com):**
+    - Nav: PS | Work · Talks · Story … Get in touch! | LinkedIn, GitHub icons, theme toggle (icons hide on phones).
+    - Hero: big bold name, one sentence ("AI product marketer with 10 years of…"), location line under it; bigger hero cards: My expertise · My experience (Dow → Swift → Salesforce) · My foundation (Ohio State → UCLA logos). My experience links to `#receipts`.
+    - Headlines tell one story: Let's talk results. → And the receipts… → Because I'm a marketer and a builder. → It's how I tell the product story on stage. → How a chemical engineer got here. → And my passions when I log off. → Let's build and market something together.
+    - Results: one intro paragraph (formula sentence lights up peach on scroll via `.scroll-lit`), then 3 stats with one-line explanations. Quote carousel removed. Salesforce pipeline numbers removed (proprietary).
+    - Experience: one row per launch with asset chips (Keynote, Demo, Press…); company logos inline after each company; Swift links to swifteducation.com.
+    - Keynote titles rewritten in plain language. Phone number removed from the site entirely; only email remains behind the "Email me" button.
+    - Footer: "Built with Claude and human judgment".
+
 ## 10. Content checklist (still open)
 
-- [ ] **Kind words:** 2–3 real quotes (name + role). Then un-comment the section, add the nav link and renumber eyebrows.
-- [ ] **Work links:** URLs for the 7 plain-text work items (launch posts, case studies, keynote videos). Swap `<span class="t-link t-plain">` for `<a class="t-link" href="…">` + the arrow span.
+- [ ] **Quotes:** the Results quote carousel was removed (Dec 2026). The old Kind words section is still commented out in `index.html` if real quotes arrive.
 - [ ] **Giving back photo** (cat / shelter), 4:5 or square.
 - [ ] **Talk videos:** YouTube links with a start time if any keynote recordings are public (they play inline, see §6a).
-- [ ] **Résumé PDF:** save as `Parth-Shah-Resume.pdf` in the site folder and un-comment the two résumé buttons (consider removing the phone number from the public copy).
+- [ ] **Résumé PDF:** save as `Parth-Shah-Resume.pdf` in the site folder and un-comment the two résumé buttons (the phone number is no longer on the site; keep it off the PDF too).
 - [ ] **Samta (faith & food) Try link** if it has its own public number/page.
 - [ ] Optional: hello@parthshah.us via Cloudflare Email Routing instead of showing Gmail.
 
