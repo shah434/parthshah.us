@@ -80,8 +80,10 @@
       <span class="nav-sep" aria-hidden="true"></span>
       <nav aria-label="Primary">
         <a href="#work">Work</a>
-        <a href="#talks">Talks</a>
+        <a href="#talks">Stage</a>
+        <a href="#apps">Apps</a>
         <a href="#story">Story</a>
+        <a href="#offscreen">Life</a>
       </nav>
       <div class="header-end">
         <a class="say-hi" href="#contact">Get in touch!</a>
@@ -183,8 +185,13 @@
             <li><span class="stat-num">5</span><span class="stat-label">main-stage <span class="hl">keynotes</span></span><span class="stat-desc">Salesforce World Tour and Dreamforce, with co-founder Parker Harris.</span></li>
           </ul>
         </div>
+      </div>
+    </section>
 
-        <h3 class="h3 spaced" id="receipts">And the receipts&hellip;</h3>
+    <!-- EXPERIENCE ("And the receipts…"): its own tinted band, still part of Work -->
+    <section id="experience" class="section">
+      <div class="wrap">
+        <h3 class="h3 receipts-h" id="receipts">And the receipts&hellip;</h3>
         <!-- Each role: one row per launch, newest first (year · name + result · asset chips).
              Roles with more than 3 rows show the first 3 and a "+ N more" button. -->
         <ul class="timeline" role="list">
@@ -202,7 +209,7 @@
           <li>
             <span class="t-date">2021 — 2025</span>
             <div>
-              <p class="t-role">Senior Manager, Product Marketing · <span class="muted">Salesforce</span><img class="role-logo" src="images/logos/salesforce.svg" alt="" loading="lazy" decoding="async"></p>
+              <p class="t-role">Senior Manager, Product Marketing · <span class="muted">Salesforce</span></p>
               <p class="body small"><span class="t-lead">Data, AI, platform and automation.</span> Hired and led the automation PMM team, then built the launch engine for 25+ AI and data launches.</p>
               <ul class="t-links" role="list">
                 <li><div class="t-link t-row"><span class="t-kind">2024</span><div class="t-body"><span class="t-name">Data Cloud — bringing any data to AI from anywhere</span><span class="t-chips"><a class="t-chip" href="https://www.salesforce.com/news/press-releases/2024/09/17/data-cloud-unstructured-data-announcement/" target="_blank" rel="noopener">Press <span aria-hidden="true">↗</span></a><a class="t-chip" href="https://www.salesforce.com/news/stories/data-cloud-vector-database-availability/" target="_blank" rel="noopener">Vector DB <span aria-hidden="true">↗</span></a><a class="t-chip" href="https://www.salesforce.com/news/press-releases/2024/04/25/zero-copy-partner-network/" target="_blank" rel="noopener">Zero Copy <span aria-hidden="true">↗</span></a><a class="t-chip" href="https://www.salesforce.com/data/zero-copy-partner-network/" target="_blank" rel="noopener">Partners <span aria-hidden="true">↗</span></a></span></div></div></li>
@@ -214,7 +221,7 @@
           <li>
             <span class="t-date">2019 — 2021</span>
             <div>
-              <p class="t-role">Product Marketing Manager · <span class="muted">Salesforce</span><img class="role-logo" src="images/logos/salesforce.svg" alt="" loading="lazy" decoding="async"></p>
+              <p class="t-role">Product Marketing Manager · <span class="muted">Salesforce</span></p>
               <p class="body small"><span class="t-lead">Commerce and MuleSoft integrations.</span> Found ways to sell Commerce and MuleSoft together, and trained 400+ sellers to pitch them.</p>
             </div>
           </li>
@@ -243,72 +250,11 @@
       </div>
     </section>
 
-    <!-- VIBE CODED APPS -->
-    <section id="apps" class="section alt">
-      <div class="wrap">
-        <p class="eyebrow">02 — Vibe coded apps</p>
-        <h2 class="h2">Because I&rsquo;m a marketer <em>and a builder.</em></h2>
-        <p class="body apps-intro">The best way to understand and market AI is to build with it, so I do.</p>
-        <!-- Screenshots sit as a floating chat card on the gradient (.has-shot). Images in images/app-*. -->
-        <ul class="apps" role="list">
-          <li class="app">
-            <div class="app-shot a1 has-shot">
-              <picture>
-                <source type="image/avif" srcset="images/app-ingredients.avif">
-                <source type="image/webp" srcset="images/app-ingredients.webp">
-                <img class="shot" src="images/app-ingredients.jpg" width="492" height="460" alt="WhatsApp chat: Food Label Check replies SAFE for a dark chocolate bar and lists each ingredient it checked" loading="lazy" decoding="async">
-              </picture>
-            </div>
-            <div class="app-body">
-              <div class="app-top"><h3 class="app-name">Food Label Check</h3><span class="app-status">In progress</span></div>
-              <p class="body small">Snap a food label on WhatsApp and get a clear verdict for your diet and allergies, with the reasons why.</p>
-              <p class="app-tags"><span>Claude Code</span><span>WhatsApp</span><span>Cloudflare Workers</span></p>
-            </div>
-            <p class="app-links"><a href="https://www.isitjain.us/" target="_blank" rel="noopener">Try it ↗</a><a href="https://github.com/shah434/ask-samta-ingredients" target="_blank" rel="noopener" class="muted">Code ↗</a></p>
-          </li>
-          <li class="app">
-            <div class="app-shot a2 has-shot">
-              <picture>
-                <source type="image/avif" srcset="images/app-jain.avif">
-                <source type="image/webp" srcset="images/app-jain.webp">
-                <img class="shot" src="images/app-jain.jpg" width="492" height="480" alt="WhatsApp chat: Samta lists what it can help with, from sunset times and fasting to restaurants and ingredient checks" loading="lazy" decoding="async">
-              </picture>
-            </div>
-            <div class="app-body">
-              <div class="app-top"><h3 class="app-name">Samta, a faith &amp; food assistant</h3><span class="app-status live">Live</span></div>
-              <p class="body small">A WhatsApp guide for faith-based diets: food checks, fasting days, restaurants and sunset times.</p>
-              <p class="app-tags"><span>Claude Code</span><span>WhatsApp</span><span>Supabase</span></p>
-            </div>
-            <p class="app-links"><a href="https://github.com/shah434/ask-samta-jain" target="_blank" rel="noopener" class="muted">Code ↗</a></p>
-          </li>
-          <li class="app">
-            <div class="app-shot a3 has-shot">
-              <picture>
-                <source type="image/avif" srcset="images/app-workout.avif">
-                <source type="image/webp" srcset="images/app-workout.webp">
-                <img class="shot" src="images/app-workout.jpg" width="600" height="684" alt="Workout screen: dumbbell bench press warmup with a form photo, a coaching cue and the muscles it works" loading="lazy" decoding="async">
-              </picture>
-            </div>
-            <div class="app-body">
-              <div class="app-top"><h3 class="app-name">Reps &amp; Recipes</h3><span class="app-status live">Live</span></div>
-              <p class="body small">Workouts built around my diet and physical therapy, synced with Oura, plus a week of vegetarian recipes.</p>
-              <p class="app-tags"><span>Claude Code</span><span>Next.js</span><span>Oura</span></p>
-            </div>
-            <!-- Demo build with made-up data and AI switched off. The code repo is private, so there's no Code link.
-                 The demo password is NOT in this file: it's in DEMO_PASS in script.js and only shows when someone clicks. -->
-            <p class="app-links"><a href="https://workout-demo-eosin.vercel.app/" target="_blank" rel="noopener">Try the demo ↗</a><button type="button" class="demo-pass" data-demo-pass aria-live="polite">Show password</button></p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- TALKS -->
+    <!-- STAGE: a dot map of the five keynote cities; hover, focus or tap a pin for the photo and talk.
+         Map dots come from tools/make-map.py, which also prints each city's % position (used in styles.css .p-*). -->
     <section id="talks" class="section">
       <div class="wrap">
-        <p class="eyebrow">03 — Stage</p>
-        <h2 class="h2">It&rsquo;s how I tell the product story <em>on stage.</em></h2>
-        <p class="body apps-intro">Five main-stage keynotes at Salesforce events on AI agents, data and automation, sharing the stage with co-founder Parker Harris and other executives.</p>
-        <!-- Stage photos: a large shot, a tall shot and two small ones. Framing per photo is set with object-position in styles.css (.stage-*). -->
+        <h3 class="h3 receipts-h">All told on the main stage as a product story, 5+ times.</h3>
         <div class="stage-grid">
           <figure class="stage-shot s-a">
             <picture>
@@ -340,48 +286,97 @@
           </figure>
         </div>
 
-        <!-- Add slides or video to a talk with  <p class="talk-links"><a href="...">Video ↗</a></p>  after .talk-kind.
-             YouTube links with a start time (&t=754, ?t=12m34s) play inline from that moment. -->
-        <ul class="talks" role="list">
-          <li class="talk">
-            <time class="talk-date" datetime="2026-01">Jan 2026</time>
-            <div class="talk-main">
-              <h3 class="talk-title">Giving AI the data it needs with Data 360</h3>
-              <p class="talk-event">Main keynote · Salesforce World Tour <img class="talk-logo" src="images/logos/salesforce.svg" alt="" width="273" height="191"></p>
+        <!-- Keynote list + small map. Hover or tap a city (list or map) to see the talk title and event.
+             Outline and pin positions come from tools/make-outline.py (.p-* rules in styles.css). -->
+        <div class="stage-panel">
+          <ul class="stage-list" role="list">
+            <li><button type="button" class="stage-row on" data-pin="p-tor" aria-expanded="true">
+              <span class="sr-date">Jan 2026</span><b>Toronto</b>
+              <span class="sr-more"><span class="sr-title">Giving AI the data it needs with Data 360</span><span class="sr-event">Main keynote · Salesforce World Tour</span></span>
+            </button></li>
+            <li><button type="button" class="stage-row" data-pin="p-den" aria-expanded="false">
+              <span class="sr-date">Apr 2025</span><b>Denver</b>
+              <span class="sr-more"><span class="sr-title">Teaching AI your business with Data 360</span><span class="sr-event">Main keynote · Salesforce World Tour</span></span>
+            </button></li>
+            <li><button type="button" class="stage-row" data-pin="p-dc" aria-expanded="false">
+              <span class="sr-date">Apr 2024</span><b>Washington, DC</b>
+              <span class="sr-more"><span class="sr-title">Teaching AI your business with Data 360</span><span class="sr-event">Main keynote · Salesforce World Tour</span></span>
+            </button></li>
+            <li><button type="button" class="stage-row" data-pin="p-ny" aria-expanded="false">
+              <span class="sr-date">Dec 2023</span><b>New York</b>
+              <span class="sr-more"><span class="sr-title">Bringing all your data together, with Parker Harris</span><span class="sr-event">Main keynote · Salesforce World Tour</span></span>
+            </button></li>
+            <li><button type="button" class="stage-row" data-pin="p-sf" aria-expanded="false">
+              <span class="sr-date">Sep 2023</span><b>San Francisco</b>
+              <span class="sr-more"><span class="sr-title">Automating workflows and building integrations</span><span class="sr-event">MuleSoft main keynote · Dreamforce</span></span>
+            </button></li>
+          </ul>
+          <div class="stage-map">
+            <svg class="stage-outline" viewBox="0 0 1000 568" aria-hidden="true" focusable="false"><path class="us" d="M24.0 40.2 L31.0 37.0 L65.3 34.6 L126.8 33.0 L215.4 32.2 L331.2 32.2 L418.3 31.6 L476.7 30.6 L506.2 29.0 L507.1 26.8 L513.3 27.1 L525.0 29.8 L542.1 34.8 L564.6 42.4 L586.5 49.9 L607.7 57.4 L628.3 64.9 L648.3 72.4 L664.6 78.7 L677.1 83.8 L685.8 87.7 L690.8 90.3 L695.7 93.4 L700.5 96.9 L705.2 100.8 L709.8 105.1 L713.3 111.4 L715.8 119.7 L717.3 130.0 L717.7 142.3 L717.3 152.9 L716.0 161.8 L714.0 168.9 L711.0 174.2 L712.3 177.9 L717.7 179.7 L727.3 179.9 L741.0 178.3 L752.2 175.9 L760.7 172.6 L766.7 168.6 L770.0 163.8 L775.2 159.6 L782.3 156.2 L791.2 153.3 L802.1 151.2 L811.5 147.8 L819.4 143.3 L825.8 137.5 L830.8 130.6 L838.4 125.2 L848.6 121.4 L861.5 119.3 L876.9 118.8 L889.8 116.5 L900.2 112.5 L908.1 106.7 L913.5 99.2 L918.6 92.2 L923.4 85.8 L927.9 79.9 L932.1 74.5 L936.7 70.9 L941.7 69.0 L947.1 68.9 L952.9 70.5 L958.1 74.8 L962.7 81.8 L966.7 91.4 L970.0 103.7 L969.2 114.5 L964.2 123.6 L955.0 131.1 L941.7 137.0 L931.2 142.9 L923.7 148.8 L919.2 154.7 L917.5 160.6 L916.9 166.3 L917.3 172.0 L918.8 177.5 L921.2 182.8 L921.0 187.7 L918.1 191.9 L912.5 195.7 L904.2 198.9 L895.8 202.1 L887.5 205.3 L879.2 208.6 L870.8 211.8 L863.6 216.2 L857.6 221.8 L852.7 228.7 L849.0 236.7 L845.8 243.9 L843.3 250.4 L841.5 256.0 L840.2 260.8 L838.4 265.8 L836.1 270.9 L833.3 276.1 L830.0 281.5 L828.0 287.4 L827.4 293.8 L828.1 300.8 L830.2 308.3 L831.2 314.7 L831.2 320.1 L830.2 324.4 L828.1 327.6 L824.5 331.5 L819.3 336.0 L812.5 341.3 L804.2 347.2 L795.9 353.2 L787.8 359.4 L779.8 365.7 L771.9 372.1 L764.6 378.4 L757.9 384.6 L751.9 390.6 L746.5 396.5 L742.3 402.5 L739.4 408.7 L737.7 415.0 L737.3 421.4 L737.7 428.9 L739.0 437.5 L741.0 447.1 L744.0 457.9 L746.8 468.2 L749.5 478.1 L752.1 487.6 L754.6 496.7 L756.0 505.6 L756.5 514.2 L755.8 522.5 L754.2 530.5 L751.6 535.6 L748.0 537.8 L743.5 537.0 L738.1 533.2 L733.1 528.2 L728.5 522.1 L724.4 514.7 L720.6 506.1 L717.4 497.7 L714.7 489.4 L712.5 481.2 L710.8 473.2 L708.2 465.8 L704.7 459.1 L700.2 453.0 L694.8 447.7 L688.4 443.1 L681.1 439.4 L672.9 436.4 L663.8 434.3 L655.3 432.7 L647.6 431.6 L640.6 431.1 L634.4 431.1 L628.0 431.3 L621.6 431.9 L615.0 432.7 L608.3 433.7 L603.5 436.2 L600.6 439.9 L599.6 445.0 L600.4 451.4 L599.1 455.9 L595.5 458.3 L589.8 458.7 L581.9 457.1 L573.3 455.3 L564.2 453.4 L554.4 451.4 L544.0 449.3 L534.9 448.2 L527.2 448.2 L520.8 449.3 L515.8 451.4 L509.6 455.1 L502.1 460.2 L493.3 466.7 L483.3 474.8 L476.0 483.3 L471.5 492.5 L469.6 502.1 L470.4 512.3 L468.6 517.8 L464.3 518.6 L457.3 514.7 L447.7 506.1 L438.5 496.6 L429.8 486.2 L421.5 474.8 L413.5 462.4 L405.8 454.3 L398.3 450.2 L391.0 450.4 L384.0 454.7 L377.2 457.1 L370.7 457.6 L364.6 456.3 L358.8 453.0 L352.3 447.7 L345.2 440.2 L337.5 430.5 L329.2 418.7 L321.1 410.6 L313.4 406.0 L306.0 405.1 L299.0 407.7 L290.6 409.8 L281.0 411.1 L270.2 411.8 L258.1 411.8 L245.3 409.9 L231.8 406.1 L217.5 400.5 L202.5 393.0 L188.7 387.6 L176.2 384.4 L165.0 383.3 L155.0 384.4 L146.1 383.2 L138.4 379.7 L131.9 374.0 L126.5 365.9 L120.1 359.1 L112.8 353.5 L104.6 349.0 L95.4 345.8 L86.7 339.9 L78.3 331.3 L70.4 320.1 L62.9 306.1 L55.8 293.3 L49.2 281.5 L42.9 270.8 L37.1 261.1 L32.1 252.0 L27.9 243.4 L24.6 235.4 L22.1 227.9 L20.5 218.7 L19.9 208.0 L20.2 195.7 L21.5 181.8 L22.4 167.0 L23.0 151.5 L23.3 135.1 L23.3 118.0 L22.7 102.1 L21.5 87.7 L19.6 74.5 L17.1 62.7 L17.0 53.1 L19.3 45.6 Z"/></svg>
+            <button type="button" class="pin p-tor on" data-pin="p-tor" aria-label="Toronto, Jan 2026"><span class="pin-dot" aria-hidden="true"></span><span class="pin-label">Toronto</span></button>
+            <button type="button" class="pin p-den" data-pin="p-den" aria-label="Denver, Apr 2025"><span class="pin-dot" aria-hidden="true"></span><span class="pin-label">Denver</span></button>
+            <button type="button" class="pin p-dc" data-pin="p-dc" aria-label="Washington, DC, Apr 2024"><span class="pin-dot" aria-hidden="true"></span><span class="pin-label">DC</span></button>
+            <button type="button" class="pin p-ny" data-pin="p-ny" aria-label="New York, Dec 2023"><span class="pin-dot" aria-hidden="true"></span><span class="pin-label">NYC</span></button>
+            <button type="button" class="pin p-sf" data-pin="p-sf" aria-label="San Francisco, Sep 2023"><span class="pin-dot" aria-hidden="true"></span><span class="pin-label">SF</span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIBE CODED APPS -->
+    <section id="apps" class="section alt">
+      <div class="wrap">
+        <p class="eyebrow">02 — Vibe coded apps</p>
+        <h2 class="h2">Because I&rsquo;m a marketer <em>and a builder.</em></h2>
+        <p class="body apps-intro">The best way to understand and market AI is to build with it, so I do.</p>
+        <!-- Screenshots sit as a floating chat card on the gradient (.has-shot). Images in images/app-*. -->
+        <ul class="apps" role="list">
+          <li class="app">
+            <div class="app-shot a1 has-shot">
+              <picture>
+                <source type="image/avif" srcset="images/app-ingredients.avif">
+                <source type="image/webp" srcset="images/app-ingredients.webp">
+                <img class="shot" src="images/app-ingredients.jpg" width="492" height="460" alt="WhatsApp chat: Food Label Check replies SAFE for a dark chocolate bar and lists each ingredient it checked" loading="lazy" decoding="async">
+              </picture>
             </div>
-            <span class="talk-kind">Toronto</span>
+            <div class="app-body">
+              <div class="app-top"><h3 class="app-name">Food Label Check</h3><span class="app-status">In progress</span></div>
+              <p class="body small">Snap a food label on WhatsApp and get a clear verdict for your diet and allergies, with the reasons why.</p>
+              <p class="app-tags"><span>Claude Code</span><span>WhatsApp</span><span>Cloudflare Workers</span><span>Supabase</span></p>
+            </div>
+            <p class="app-links"><a href="https://www.isitjain.us/" target="_blank" rel="noopener">Try it ↗</a><a href="https://github.com/shah434/ask-samta-ingredients" target="_blank" rel="noopener" class="muted">Code ↗</a></p>
           </li>
-          <li class="talk">
-            <time class="talk-date" datetime="2025-04">Apr 2025</time>
-            <div class="talk-main">
-              <h3 class="talk-title">Teaching AI your business with Data 360</h3>
-              <p class="talk-event">Main keynote · Salesforce World Tour <img class="talk-logo" src="images/logos/salesforce.svg" alt="" width="273" height="191"></p>
+          <li class="app">
+            <div class="app-shot a2 has-shot">
+              <picture>
+                <source type="image/avif" srcset="images/app-jain.avif">
+                <source type="image/webp" srcset="images/app-jain.webp">
+                <img class="shot" src="images/app-jain.jpg" width="492" height="480" alt="WhatsApp chat: Samta lists what it can help with, from sunset times and fasting to restaurants and ingredient checks" loading="lazy" decoding="async">
+              </picture>
             </div>
-            <span class="talk-kind">Denver</span>
+            <div class="app-body">
+              <div class="app-top"><h3 class="app-name">Samta, a faith &amp; food assistant</h3><span class="app-status live">Live</span></div>
+              <p class="body small">A WhatsApp guide for faith-based diets: food checks, fasting days, restaurants and sunset times.</p>
+              <p class="app-tags"><span>Claude Code</span><span>WhatsApp</span><span>Supabase</span><span>Cloudflare Workers</span></p>
+            </div>
+            <p class="app-links"><a href="https://www.asksamta.com/" target="_blank" rel="noopener">Website ↗</a><a href="https://github.com/shah434/ask-samta-jain" target="_blank" rel="noopener" class="muted">Code ↗</a></p>
           </li>
-          <li class="talk">
-            <time class="talk-date" datetime="2024-04">Apr 2024</time>
-            <div class="talk-main">
-              <h3 class="talk-title">Teaching AI your business with Data 360</h3>
-              <p class="talk-event">Main keynote · Salesforce World Tour <img class="talk-logo" src="images/logos/salesforce.svg" alt="" width="273" height="191"></p>
+          <li class="app">
+            <div class="app-shot a3 has-shot">
+              <picture>
+                <source type="image/avif" srcset="images/app-workout.avif">
+                <source type="image/webp" srcset="images/app-workout.webp">
+                <img class="shot" src="images/app-workout.jpg" width="600" height="684" alt="Workout screen: dumbbell bench press warmup with a form photo, a coaching cue and the muscles it works" loading="lazy" decoding="async">
+              </picture>
             </div>
-            <span class="talk-kind">Washington, DC</span>
-          </li>
-          <li class="talk">
-            <time class="talk-date" datetime="2023-12">Dec 2023</time>
-            <div class="talk-main">
-              <h3 class="talk-title">Bringing all your data together, with Parker Harris</h3>
-              <p class="talk-event">Main keynote · Salesforce World Tour <img class="talk-logo" src="images/logos/salesforce.svg" alt="" width="273" height="191"></p>
+            <div class="app-body">
+              <div class="app-top"><h3 class="app-name">Reps &amp; Recipes</h3><span class="app-status live">Live</span></div>
+              <p class="body small">Workouts built around my diet and physical therapy, synced with Oura, plus a week of vegetarian recipes.</p>
+              <p class="app-tags"><span>Claude Code</span><span>Next.js</span><span>Oura</span></p>
             </div>
-            <span class="talk-kind">New York</span>
-          </li>
-          <li class="talk">
-            <time class="talk-date" datetime="2023-09">Sep 2023</time>
-            <div class="talk-main">
-              <h3 class="talk-title">Automating workflows and building integrations</h3>
-              <p class="talk-event">MuleSoft main keynote · Dreamforce <img class="talk-logo talk-logo-mule" src="images/logos/mulesoft.svg" alt="" width="24" height="24"></p>
-            </div>
-            <span class="talk-kind">San Francisco</span>
+            <!-- Demo build with made-up data and AI switched off. The code repo is private, so there's no Code link.
+                 The demo password is NOT in this file: it's in DEMO_PASS in script.js and only shows when someone clicks. -->
+            <p class="app-links"><a href="https://workout-demo-eosin.vercel.app/" target="_blank" rel="noopener">Try the demo ↗</a><button type="button" class="demo-pass" data-demo-pass aria-live="polite">Show password</button></p>
           </li>
         </ul>
       </div>
@@ -415,7 +410,7 @@
     <!-- PERSONAL STORY -->
     <section id="story" class="section">
       <div class="wrap narrow">
-        <p class="eyebrow">04 — Story</p>
+        <p class="eyebrow">03 — Story</p>
         <h2 class="h2">How a chemical engineer <em>got here.</em></h2>
         <div class="prose scroll-lit">
           <!-- Phrases in <span class="key"> change to the accent colour as they light up on scroll. -->
@@ -431,7 +426,7 @@
     <!-- LIFE OFF-SCREEN -->
     <section id="offscreen" class="section alt">
       <div class="wrap">
-        <p class="eyebrow">05 — Life</p>
+        <p class="eyebrow">04 — Life</p>
         <h2 class="h2">And what keeps me <em>curious.</em></h2>
         <!-- Photos: 4:5 crops in images/ofs-*. To crossfade a tile between two photos, add a second
              <picture class="ofs-alt"> inside .ofs-media. Reduced-motion visitors see the first one only. -->

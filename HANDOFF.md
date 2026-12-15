@@ -285,6 +285,12 @@ What's in place:
     - Keynote titles rewritten in plain language. Phone number removed from the site entirely; only email remains behind the "Email me" button.
     - Footer: "Built with Claude and human judgment".
 
+32. **Stage + polish (Dec 2026):**
+    - Stage now sits right under "And the receipts…" (no eyebrow number): heading "All told on the main stage as a product story, 5+ times.", the original 4-photo grid, then a panel with the keynote list and a small outline map (`tools/make-outline.py` prints the path and pin %s). Hover/focus/tap a city in the list or on the map to show its talk title and event. Photos are deliberately not tied to cities.
+    - Nav: Work · Stage · Apps · Story · Life (scrolls sideways on phones). Sections open with a faint pink wash; "And the receipts…" is its own band (`#experience`).
+    - Salesforce logo only on the Director role. UCLA logo shows its colours on hover. Samta has a Website link (asksamta.com); app tags updated.
+    - Local-only comparison pages live in `.claude/*.html` (never deployed, not committed).
+
 ## 10. Content checklist (still open)
 
 - [ ] **Quotes:** the Results quote carousel was removed (Dec 2026). The old Kind words section is still commented out in `index.html` if real quotes arrive.

@@ -115,10 +115,19 @@ h1, h2, h3, p, ul, ol, figure, blockquote { margin: 0; }
   background: linear-gradient(90deg, var(--text) 50%, transparent 50%);
   border: 1.5px solid var(--text);
 }
+@media (max-width: 760px) { .header-end .social, .header-end .nav-sep { display: none; } }
 @media (max-width: 560px) {
+  /* five links don't fit beside "Get in touch!": the link row scrolls sideways, fading at its edges */
   .header-row { gap: .35rem; }
+  .header-row > .nav-sep { display: none; }
+  .site-header nav {
+    flex: 1 1 auto; min-width: 0; overflow-x: auto; scrollbar-width: none; font-size: .9rem;
+    -webkit-mask: linear-gradient(90deg, #000 85%, transparent); mask: linear-gradient(90deg, #000 85%, transparent);
+  }
+  .site-header nav::-webkit-scrollbar { display: none; }
   .site-header nav a { padding-inline: .4rem; }
-  .header-end .social, .header-end .nav-sep { display: none; }
+  .header-end { margin-left: 0; flex: none; }
+  .header-end .theme-toggle { display: none; }
 }
 
 /* ---------- Type ---------- */
@@ -307,7 +316,7 @@ html.theme-light .a-swift img { filter: invert(1); }
 @media (hover: hover) {
   .hcard:hover .arc-fill { transform: scaleX(1); }
   .hcard:hover .arc-logo img { opacity: 1; scale: 1.06; }
-  .hcard:hover .a-dow img, .hcard:hover .a-sf img { filter: none; }
+  .hcard:hover .a-dow img, .hcard:hover .a-sf img, .hcard:hover .a-ucla img { filter: none; }
   html.theme-light .hcard:hover .a-swift img { filter: invert(1); }
   .hcard:hover .arc-stop:nth-of-type(2) img { transition-delay: .3s; }
   .hcard:hover .arc-stop.now img { transition-delay: .65s; }
@@ -348,6 +357,15 @@ img.ofs-img { display: block; width: 100%; height: auto; object-fit: cover; opac
 /* ---------- Sections ---------- */
 .section { padding-block: clamp(2.5rem, 5vw, 4rem); border-top: 1px solid var(--line); }
 .section.alt { background: var(--surface); }
+/* Each chapter opens with a faint pink wash that fades into the page (one colour throughout) */
+#work, #experience, #apps, #talks, #story, #offscreen {
+  --tint: var(--pink);
+  border-top: 0;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--tint) var(--tint-amt, 11%), var(--sec-bg, var(--bg))), var(--sec-bg, var(--bg)) 55%);
+}
+#apps, #offscreen { --sec-bg: var(--surface); }
+html.theme-light :is(#work, #experience, #apps, #talks, #story, #offscreen) { --tint-amt: 14%; }
+.receipts-h { font-family: var(--display); font-size: clamp(1.6rem, 3vw, 2.25rem); font-weight: 500; letter-spacing: -0.02em; margin-bottom: 1.5rem; }
 
 .stats {
   list-style: none; padding: 0;
@@ -617,7 +635,7 @@ html.theme-light .progress { background: linear-gradient(90deg, var(--blue), var
 /* ---------- Talks ---------- */
 /* Stage photos: big shot left, tall shot middle, two small ones stacked right (2 columns on phones) */
 .stage-grid {
-  display: grid; gap: .6rem; margin-bottom: 1.75rem;
+  display: grid; gap: .6rem; margin-bottom: 1rem;
   grid-template-columns: 2fr 1fr 1fr; grid-template-rows: repeat(2, clamp(8.5rem, 15vw, 12rem));
   grid-template-areas: "a b c" "a b d";
 }
@@ -774,3 +792,53 @@ html.js .timeline > li.in .t-links li { opacity: 1; translate: 0 0; transition-d
 /* contact buttons: address fades in when revealed */
 .btn.revealed { animation: reveal-in .4s var(--ease-out); font-variant-numeric: tabular-nums; }
 @keyframes reveal-in { from { opacity: .3; translate: 0 .15rem; } }
+
+/* =====================================================================
+   Stage: photo grid, then a keynote list beside a small outline map.
+   Hover, focus or tap a city (list row or map pin) to show its talk title and event.
+   Pin %s come from tools/make-outline.py.
+   ===================================================================== */
+.stage-panel {
+  display: grid; gap: .75rem 2rem; align-items: center; padding: .6rem clamp(.8rem, 2vw, 1.2rem);
+  border: 1px solid var(--line); border-radius: 1.2rem; background: color-mix(in srgb, var(--text) 3%, transparent);
+}
+@media (min-width: 760px) { .stage-panel { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); } }
+.stage-list { list-style: none; padding: 0; display: grid; gap: .1rem; }
+.stage-row {
+  width: 100%; display: grid; grid-template-columns: 4.2rem 1fr; column-gap: .5rem; align-items: baseline; text-align: left;
+  padding: .3rem .7rem; border: 0; border-radius: .55rem; background: none; color: var(--text); font: inherit; font-size: .88rem; cursor: pointer;
+  transition: background-color .25s;
+}
+.sr-date { color: var(--muted); font-size: .8rem; font-variant-numeric: tabular-nums; }
+.stage-row b { font-weight: 500; transition: color .25s; }
+/* details open under the city when it's picked */
+.sr-more { grid-column: 2; display: none; flex-direction: column; gap: 0; margin-top: .1rem; }
+.sr-title { font-size: .84rem; line-height: 1.3; color: var(--text); }
+.sr-event { font-size: .74rem; color: var(--muted); }
+.stage-row.on .sr-more { display: flex; animation: card-in .35s var(--ease-out); }
+@keyframes card-in { from { opacity: 0; translate: 0 -.25rem; } }
+@media (hover: hover) { .stage-row:hover { background: color-mix(in srgb, var(--text) 6%, transparent); } }
+.stage-row.on { background: color-mix(in srgb, var(--accent) 14%, transparent); }
+.stage-row.on b { color: var(--ink); }
+.stage-row:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+/* small map */
+.stage-map { position: relative; width: 100%; max-width: 16.5rem; justify-self: center; }
+.stage-outline { display: block; width: 100%; height: auto; overflow: visible; }
+.stage-outline .us { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linejoin: round; vector-effect: non-scaling-stroke; opacity: .9; }
+.pin { position: absolute; left: var(--x); top: var(--y); translate: -50% -50%; padding: .5rem; border: 0; background: none; cursor: pointer; font: inherit; color: var(--muted); }
+.p-sf  { --x: 5.1%;  --y: 48.0%; }
+.p-den { --x: 34.2%; --y: 40.6%; }
+.p-tor { --x: 76.9%; --y: 25.8%; }
+.p-dc  { --x: 80.8%; --y: 43.7%; }
+.p-ny  { --x: 85.8%; --y: 36.9%; }
+.pin-dot { display: block; width: .28rem; height: .28rem; border-radius: 50%; background: color-mix(in srgb, var(--accent) 55%, var(--bg)); transition: scale .35s var(--spring), background-color .25s; }
+.pin-label { position: absolute; left: 50%; bottom: calc(100% - .1rem); translate: -50% 0; padding: .12rem .45rem; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); color: var(--text); font-size: .64rem; font-weight: 500; line-height: 1.3; white-space: nowrap; transition: color .25s, background-color .25s, border-color .25s; }
+.p-dc .pin-label, .p-sf .pin-label { bottom: auto; top: calc(100% - .1rem); }
+.p-ny .pin-label { left: calc(100% - .3rem); bottom: auto; top: 50%; translate: 0 -50%; }
+.p-sf .pin-label { left: .2rem; translate: 0 0; }
+.pin.on .pin-dot { background: var(--accent); scale: 1.7; animation: ring 2.4s ease-out infinite; }
+.pin.on .pin-label { background: var(--accent); border-color: var(--accent); color: var(--on-accent, #000); z-index: 1; }
+@keyframes ring { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--accent) 55%, transparent); } 100% { box-shadow: 0 0 0 .3rem transparent; } }
+@media (hover: hover) { .pin:hover .pin-dot { background: var(--accent); scale: 1.4; } .pin:hover .pin-label { border-color: var(--accent); } }
+.pin:focus-visible { outline: none; } .pin:focus-visible .pin-dot { outline: 2px solid var(--text); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .pin.on .pin-dot, .stage-row.on .sr-more { animation: none; } }

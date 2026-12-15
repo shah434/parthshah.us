@@ -413,4 +413,17 @@
     var top = document.getElementById('top');
     if (top) navIO.observe(top); // clears the highlight while the hero is in view
   }
+
+  /* ---------- Stage: hover/focus/tap a city (list row or map pin) -> open its details and light its pin ---------- */
+  var stageRows = document.querySelectorAll('.stage-row');
+  var stagePins = document.querySelectorAll('.stage-map .pin');
+  function pickTalk(id) {
+    stageRows.forEach(function (r) { var on = r.dataset.pin === id; r.classList.toggle('on', on); r.setAttribute('aria-expanded', on ? 'true' : 'false'); });
+    stagePins.forEach(function (p) { p.classList.toggle('on', p.dataset.pin === id); });
+  }
+  [stageRows, stagePins].forEach(function (list) {
+    list.forEach(function (el) {
+      ['click', 'mouseenter', 'focus'].forEach(function (ev) { el.addEventListener(ev, function () { pickTalk(el.dataset.pin); }); });
+    });
+  });
 })();
