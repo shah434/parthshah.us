@@ -366,6 +366,8 @@ img.ofs-img { display: block; width: 100%; height: auto; object-fit: cover; opac
 #apps, #offscreen { --sec-bg: var(--surface); }
 html.theme-light :is(#work, #experience, #apps, #talks, #story, #offscreen) { --tint-amt: 14%; }
 .receipts-h { font-family: var(--display); font-size: clamp(1.6rem, 3vw, 2.25rem); font-weight: 500; letter-spacing: -0.02em; margin-bottom: 1.5rem; }
+.receipts-h em { font-style: normal; color: var(--accent); }
+.receipts-h + .stage-sub { margin: -.75rem 0 1.5rem; max-width: 40rem; }
 
 .stats {
   list-style: none; padding: 0;
@@ -434,46 +436,66 @@ html.theme-light .logos span { color: rgb(0 0 0 / .45); }
 
 /* ---------- Vibe coded apps ---------- */
 .apps-intro { max-width: 40rem; margin: -.75rem 0 1.5rem; }
-.apps { list-style: none; padding: 0; display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(min(19rem, 100%), 1fr)); }
-.app {
-  display: flex; flex-direction: column; overflow: hidden;
-  background: var(--bg); border: 1px solid var(--line); border-radius: 1rem;
-  transition: border-color .3s, translate .4s var(--ease-out);
+/* Apps accordion: one row per app; the open one shows a half iPhone and the details */
+.acc { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); }
+.acc-item { border-bottom: 1px solid var(--line); }
+.acc-h { margin: 0; font: inherit; }
+.acc-head {
+  width: 100%; display: grid; grid-template-columns: 2.5rem 1fr auto 1.25rem; align-items: center; gap: 1rem;
+  padding: 1.35rem 0; background: none; border: 0; color: var(--text); font: inherit; text-align: left; cursor: pointer;
 }
-.app-shot { position: relative; aspect-ratio: 16 / 10; overflow: hidden; }
-.app-shot.a1 { background: linear-gradient(135deg, var(--peach), var(--purple)); }
-.app-shot.a2 { background: linear-gradient(135deg, var(--blue), var(--green)); }
-.app-shot.a3 { background: linear-gradient(135deg, var(--pink), var(--peach) 60%, var(--green)); }
-/* mock app window; swap for <img src="app.jpg" alt=""> inside .app-shot */
-.app-shot::after {
-  content: ""; position: absolute; inset: 16% 9% -12%; border-radius: .6rem .6rem 0 0;
-  background:
-    radial-gradient(circle at .9rem .8rem, rgb(0 0 0 / .25) .22rem, transparent .25rem),
-    radial-gradient(circle at 1.7rem .8rem, rgb(0 0 0 / .25) .22rem, transparent .25rem),
-    radial-gradient(circle at 2.5rem .8rem, rgb(0 0 0 / .25) .22rem, transparent .25rem),
-    linear-gradient(rgb(0 0 0 / .06) 1.6rem, transparent 1.6rem),
-    rgb(255 255 255 / .82);
-  box-shadow: 0 1rem 2rem -.75rem rgb(0 0 0 / .35);
-  transition: translate .6s var(--spring);
+.acc-num { font-size: .8rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.acc-name { font-family: var(--display); font-size: clamp(1.25rem, 2.4vw, 1.6rem); font-weight: 500; letter-spacing: -0.01em; transition: color .25s; }
+@media (hover: hover) { .acc-head:hover .acc-name { color: var(--ink); } }
+.acc-item.open .acc-name { color: var(--ink); }
+.acc-head:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: .25rem; }
+.acc-icon { position: relative; width: 1rem; height: 1rem; justify-self: end; }
+.acc-icon::before, .acc-icon::after { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 1.5px; background: currentColor; transition: rotate .3s var(--ease-out); }
+.acc-icon::after { rotate: 90deg; }
+.acc-item.open .acc-icon::after { rotate: 0deg; }
+.acc-panel { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .5s var(--ease-out); }
+.acc-item.open .acc-panel { grid-template-rows: 1fr; }
+.acc-inner { overflow: hidden; min-height: 0; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 2.5rem; align-items: center; padding-left: 3.5rem; }
+.acc-item.open .acc-inner { padding-bottom: 1.75rem; }
+.acc-item:not(.open) .acc-inner { visibility: hidden; transition: visibility 0s .5s; }
+/* Coloured tile; the phone rises from its bottom edge and fills most of it */
+.acc-shot { position: relative; height: clamp(20rem, 36vw, 27rem); overflow: hidden; display: flex; justify-content: center; align-items: flex-end; padding-top: 2.5rem; }
+.acc-shot.a1 { --g1: var(--peach); --g2: var(--purple); }
+.acc-shot.a2 { --g1: var(--blue); --g2: var(--green); }
+.acc-shot.a3 { --g1: var(--pink); --g2: var(--green); }
+/* No box: the phone sits on the page with a soft glow in the app's colours, fading out at the bottom */
+.acc-shot { -webkit-mask-image: linear-gradient(#000 82%, transparent); mask-image: linear-gradient(#000 82%, transparent); }
+.iphone {
+  position: relative; width: min(74%, 21rem); height: 100%;
+  background: #0b0b0b; border-radius: 2.4rem 2.4rem 0 0; padding: .55rem .55rem 0;
+  box-shadow:
+    inset 0 0 0 1.5px rgb(255 255 255 / .14),
+    -1rem -.75rem 3.5rem -1.25rem color-mix(in srgb, var(--g1) 38%, transparent),
+    1rem 0 3.5rem -1.25rem color-mix(in srgb, var(--g2) 32%, transparent);
 }
-.app-shot img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-/* Real screenshot: a floating chat card on the gradient instead of the mock window */
-.app-shot.has-shot::after { display: none; }
-.app-shot img.shot {
-  inset: auto; left: 50%; top: 1.4rem; translate: -50% 0; width: min(68%, 19rem); height: auto;
-  border-radius: .75rem; box-shadow: 0 1.25rem 2.5rem -1rem rgb(0 0 0 / .55);
-  transition: translate .5s var(--ease-out);
+/* Dynamic Island */
+.iphone::before { content: ""; position: absolute; z-index: 1; top: 1.05rem; left: 50%; translate: -50% 0; width: 26%; height: .95rem; border-radius: 999px; background: #000; }
+.iphone picture { display: block; height: 100%; border-radius: 1.9rem 1.9rem 0 0; overflow: hidden; background: #111b21; padding-top: 2.25rem; }
+.iphone img { display: block; width: 100%; height: auto; }
+.acc-body { display: grid; gap: .9rem; align-content: center; }
+.acc-desc { color: var(--muted); max-width: 30rem; }
+.acc-body .app-tags { margin-top: 0; }
+.acc-body .app-links { padding: 0; gap: .4rem; flex-wrap: wrap; }
+.acc-body .app-links .t-chip { font-size: .85rem; min-height: 2.1rem; padding: .25rem .9rem; }
+.t-chip.demo-pass { appearance: none; background: none; font: inherit; font-size: .85rem; font-weight: 500; cursor: pointer; }
+.t-chip.demo-pass.shown { background: none; color: var(--text); border-color: var(--line); translate: none; cursor: text; }
+@media (max-width: 760px) {
+  .acc-head { grid-template-columns: 1.75rem 1fr auto 1rem; gap: .75rem; }
+  .acc-inner { grid-template-columns: 1fr; gap: 1.25rem; padding-left: 0; }
+  .acc-shot { height: 24rem; }
+  .iphone { width: min(88%, 20rem); }
 }
-@media (hover: hover) { .app:hover .app-shot img.shot { translate: -50% -.4rem; } }
-.app-body { padding: 1.25rem 1.4rem 1rem; display: grid; gap: .55rem; flex: 1; align-content: start; }
-.app-top { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
-.app-name { font-family: var(--display); font-size: 1.3rem; font-weight: 500; letter-spacing: -0.01em; }
 .app-status { font-size: .75rem; color: var(--muted); display: inline-flex; align-items: center; gap: .4rem; white-space: nowrap; }
 .app-status::before { content: ""; width: .45rem; height: .45rem; border-radius: 50%; background: var(--muted); }
 .app-status.live::before { background: var(--green); }
 .app-tags { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .35rem; }
 .app-tags span { font-size: .75rem; padding: .2rem .6rem; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); }
-.app-links { display: flex; gap: 1.25rem; padding: 0 1.4rem .4rem; }
+.app-links { display: flex; gap: 1.25rem; margin: 0; }
 .app-links a { padding-block: .75rem; font-size: .9rem; font-weight: 500; }
 .demo-pass {
   appearance: none; background: none; border: 0; padding: .75rem 0; font: inherit; font-size: .9rem; font-weight: 500;
@@ -481,15 +503,11 @@ html.theme-light .logos span { color: rgb(0 0 0 / .45); }
 }
 @media (hover: hover) { .demo-pass:hover { color: var(--ink); } }
 .demo-pass.shown { color: var(--text); cursor: text; user-select: all; }
-@media (hover: hover) {
-  .app:hover { border-color: color-mix(in srgb, var(--accent) 60%, var(--line)); translate: 0 -4px; }
-  .app:hover .app-shot::after { translate: 0 -6%; }
-}
 
 /* ---------- Footer ---------- */
 .site-footer { border-top: 1px solid var(--line); padding-block: 1.25rem; font-size: .9rem; }
 #receipts { scroll-margin-top: 5.5rem; }
-.footer-credit .built { display: block; font-size: .8rem; margin-top: .2rem; opacity: .8; }
+.footer-credit .built { display: block; margin-top: .2rem; }
 .footer-row { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
 .footer-row a { padding-block: .75rem; }
 .site-footer { padding-bottom: max(1.25rem, env(safe-area-inset-bottom)); }
@@ -630,7 +648,7 @@ html.theme-light .progress { background: linear-gradient(90deg, var(--blue), var
 /* Pause decorative loops while the hero is scrolled away */
 .hero.paused *, .hero.paused *::before, .hero.paused *::after { animation-play-state: paused !important; }
 
-@media (prefers-reduced-motion: reduce) { .app, .app-shot::after { translate: none !important; } }
+
 
 /* ---------- Talks ---------- */
 /* Stage photos: big shot left, tall shot middle, two small ones stacked right (2 columns on phones) */
@@ -842,3 +860,5 @@ html.js .timeline > li.in .t-links li { opacity: 1; translate: 0 0; transition-d
 @media (hover: hover) { .pin:hover .pin-dot { background: var(--accent); scale: 1.4; } .pin:hover .pin-label { border-color: var(--accent); } }
 .pin:focus-visible { outline: none; } .pin:focus-visible .pin-dot { outline: 2px solid var(--text); outline-offset: 3px; }
 @media (prefers-reduced-motion: reduce) { .pin.on .pin-dot, .stage-row.on .sr-more { animation: none; } }
+
+@media (prefers-reduced-motion: reduce) { .acc-panel, .acc-icon::before, .acc-icon::after { transition: none; } }

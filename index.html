@@ -80,9 +80,9 @@
       <a href="#top" class="logo" aria-label="Parth Shah, back to top">PS</a>
       <span class="nav-sep" aria-hidden="true"></span>
       <nav aria-label="Primary">
+        <a href="#story">Story</a>
         <a href="#work">Work</a>
         <a href="#apps">Apps</a>
-        <a href="#story">Story</a>
         <a href="#offscreen">Life</a>
       </nav>
       <div class="header-end">
@@ -168,10 +168,26 @@
       </div>
     </section>
 
+    <!-- PERSONAL STORY -->
+    <section id="story" class="section">
+      <div class="wrap narrow">
+        <p class="eyebrow">01 — Story</p>
+        <h2 class="h2">How a chemical engineer <em>got here.</em></h2>
+        <div class="prose scroll-lit">
+          <!-- Phrases in <span class="key"> change to the accent colour as they light up on scroll. -->
+          <p>Curiosity is what drives me, and it's behind every turn in this story.</p>
+          <p>I started as a <span class="key">chemical engineer at The Ohio State University</span>, which taught me to break big problems into small ones. That's still how I work. Then I spent three years at <span class="key">Dow Chemical</span>, selling to the C-suite. That's where I learned that customers buy the story, not the spec sheet.</p>
+          <p>To get into tech, I joined Swift Education Systems, an <span class="key">early-stage edtech startup</span>, to run marketing, and grew revenue by repositioning it for a bigger market.</p>
+          <p>An <span class="key">MBA at UCLA Anderson</span> and a product internship at DirecTV pulled me deeper into product. At <span class="key">Salesforce</span> I went from MuleSoft to platform to data and AI, and now I lead marketing for AI agents. What I care about hasn't changed: make the complex obvious, then build a launch process the next team can reuse.</p>
+          <p>I also <span class="key">believe in paying it forward</span>. I got here because people invested in me, so I invest in the people around me: elevating their work, opening doors, and helping them get to their next step.</p>
+        </div>
+      </div>
+    </section>
+
     <!-- WORK / EXPERIENCE -->
     <section id="work" class="section">
       <div class="wrap">
-        <p class="eyebrow">01 — Results</p>
+        <p class="eyebrow">02 — Results</p>
         <h2 class="h2">Let&rsquo;s talk <em>results.</em></h2>
 
         <!-- What I do + how I work, in one paragraph -->
@@ -191,7 +207,7 @@
     <!-- EXPERIENCE ("And the receipts…"): its own tinted band, still part of Work -->
     <section id="experience" class="section">
       <div class="wrap">
-        <h3 class="h3 receipts-h" id="receipts">And the receipts&hellip;</h3>
+        <h3 class="h3 receipts-h" id="receipts">And see the receipts&hellip;</h3>
         <!-- Each role: one row per launch, newest first (year · name + result · asset chips).
              Roles with more than 3 rows show the first 3 and a "+ N more" button. -->
         <ul class="timeline" role="list">
@@ -254,7 +270,8 @@
          Map dots come from tools/make-map.py, which also prints each city's % position (used in styles.css .p-*). -->
     <section id="talks" class="section">
       <div class="wrap">
-        <h3 class="h3 receipts-h">All told on the main stage as a product story, 5+ times.</h3>
+        <h3 class="h3 receipts-h">I build the story. Then I bring it to the main stage.</h3>
+        <p class="body stage-sub scroll-lit">Making the complex feel simple, and the product story unforgettable.</p>
         <div class="stage-grid">
           <figure class="stage-shot s-a">
             <picture>
@@ -326,57 +343,81 @@
     <!-- VIBE CODED APPS -->
     <section id="apps" class="section alt">
       <div class="wrap">
-        <p class="eyebrow">02 — Vibe coded apps</p>
+        <p class="eyebrow">03 — Vibe coded apps</p>
         <h2 class="h2">Because I&rsquo;m a marketer <em>and a builder.</em></h2>
-        <p class="body apps-intro">The best way to understand and market AI is to build with it, so I do.</p>
+        <p class="body apps-intro scroll-lit">The best way to understand and market AI is to build with it, so I do.</p>
         <!-- Screenshots sit as a floating chat card on the gradient (.has-shot). Images in images/app-*. -->
-        <ul class="apps" role="list">
-          <li class="app">
-            <div class="app-shot a1 has-shot">
-              <picture>
-                <source type="image/avif" srcset="images/app-ingredients.avif">
-                <source type="image/webp" srcset="images/app-ingredients.webp">
-                <img class="shot" src="images/app-ingredients.jpg" width="492" height="460" alt="WhatsApp chat: Food Label Check replies SAFE for a dark chocolate bar and lists each ingredient it checked" loading="lazy" decoding="async">
-              </picture>
-            </div>
-            <div class="app-body">
-              <div class="app-top"><h3 class="app-name">Food Label Check</h3><span class="app-status">In progress</span></div>
-              <p class="body small">Snap a food label on WhatsApp and get a clear verdict for your diet and allergies, with the reasons why.</p>
-              <p class="app-tags"><span>Claude Code</span><span>WhatsApp</span><span>Cloudflare Workers</span><span>Supabase</span></p>
-            </div>
-            <p class="app-links"><a href="https://www.isitjain.us/" target="_blank" rel="noopener">Try it ↗</a><a href="https://github.com/shah434/ask-samta-ingredients" target="_blank" rel="noopener" class="muted">Code ↗</a></p>
+        <ul class="acc" role="list">
+          <li class="acc-item open">
+            <h3 class="acc-h">
+              <button type="button" class="acc-head" aria-expanded="true" aria-controls="app-panel-1">
+                <span class="acc-num">01</span><span class="acc-name">Food Label Check</span><span class="app-status">In progress</span><span class="acc-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="acc-panel" id="app-panel-1"><div class="acc-inner">
+              <div class="acc-shot a1">
+                <div class="iphone">
+                  <picture>
+                    <source type="image/avif" srcset="images/app-ingredients.avif">
+                    <source type="image/webp" srcset="images/app-ingredients.webp">
+                    <img src="images/app-ingredients.jpg" width="492" height="460" alt="WhatsApp chat: Food Label Check replies SAFE for a dark chocolate bar and lists each ingredient it checked" loading="lazy" decoding="async">
+                  </picture>
+                </div>
+              </div>
+              <div class="acc-body">
+                <p class="body acc-desc">Snap a food label on WhatsApp and get a clear verdict for your diet and allergies, with the reasons why.</p>
+                <p class="app-tags"><span>Claude Code</span><span>WhatsApp</span><span>Cloudflare Workers</span><span>Supabase</span></p>
+                <p class="app-links"><a class="t-chip" href="https://www.isitjain.us/" target="_blank" rel="noopener">Try it <span aria-hidden="true">↗</span></a><a class="t-chip" href="https://github.com/shah434/ask-samta-ingredients" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+              </div>
+            </div></div>
           </li>
-          <li class="app">
-            <div class="app-shot a2 has-shot">
-              <picture>
-                <source type="image/avif" srcset="images/app-jain.avif">
-                <source type="image/webp" srcset="images/app-jain.webp">
-                <img class="shot" src="images/app-jain.jpg" width="492" height="480" alt="WhatsApp chat: Samta lists what it can help with, from sunset times and fasting to restaurants and ingredient checks" loading="lazy" decoding="async">
-              </picture>
-            </div>
-            <div class="app-body">
-              <div class="app-top"><h3 class="app-name">Samta, a faith &amp; food assistant</h3><span class="app-status live">Live</span></div>
-              <p class="body small">A WhatsApp guide for faith-based diets: food checks, fasting days, restaurants and sunset times.</p>
-              <p class="app-tags"><span>Claude Code</span><span>WhatsApp</span><span>Supabase</span><span>Cloudflare Workers</span></p>
-            </div>
-            <p class="app-links"><a href="https://www.asksamta.com/" target="_blank" rel="noopener">Website ↗</a><a href="https://github.com/shah434/ask-samta-jain" target="_blank" rel="noopener" class="muted">Code ↗</a></p>
+          <li class="acc-item">
+            <h3 class="acc-h">
+              <button type="button" class="acc-head" aria-expanded="false" aria-controls="app-panel-2">
+                <span class="acc-num">02</span><span class="acc-name">Samta, a faith &amp; food assistant</span><span class="app-status live">Live</span><span class="acc-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="acc-panel" id="app-panel-2"><div class="acc-inner">
+              <div class="acc-shot a2">
+                <div class="iphone">
+                  <picture>
+                    <source type="image/avif" srcset="images/app-jain.avif">
+                    <source type="image/webp" srcset="images/app-jain.webp">
+                    <img src="images/app-jain.jpg" width="492" height="480" alt="WhatsApp chat: Samta lists what it can help with, from sunset times and fasting to restaurants and ingredient checks" loading="lazy" decoding="async">
+                  </picture>
+                </div>
+              </div>
+              <div class="acc-body">
+                <p class="body acc-desc">A WhatsApp guide for faith-based diets: food checks, fasting days, restaurants and sunset times.</p>
+                <p class="app-tags"><span>Claude Code</span><span>WhatsApp</span><span>Supabase</span><span>Cloudflare Workers</span></p>
+                <p class="app-links"><a class="t-chip" href="https://www.asksamta.com/" target="_blank" rel="noopener">Website <span aria-hidden="true">↗</span></a><a class="t-chip" href="https://github.com/shah434/ask-samta-jain" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a></p>
+              </div>
+            </div></div>
           </li>
-          <li class="app">
-            <div class="app-shot a3 has-shot">
-              <picture>
-                <source type="image/avif" srcset="images/app-workout.avif">
-                <source type="image/webp" srcset="images/app-workout.webp">
-                <img class="shot" src="images/app-workout.jpg" width="600" height="684" alt="Workout screen: dumbbell bench press warmup with a form photo, a coaching cue and the muscles it works" loading="lazy" decoding="async">
-              </picture>
-            </div>
-            <div class="app-body">
-              <div class="app-top"><h3 class="app-name">Reps &amp; Recipes</h3><span class="app-status live">Live</span></div>
-              <p class="body small">Workouts built around my diet and physical therapy, synced with Oura, plus a week of vegetarian recipes.</p>
-              <p class="app-tags"><span>Claude Code</span><span>Next.js</span><span>Oura</span></p>
-            </div>
-            <!-- Demo build with made-up data and AI switched off. The code repo is private, so there's no Code link.
+          <li class="acc-item">
+            <h3 class="acc-h">
+              <button type="button" class="acc-head" aria-expanded="false" aria-controls="app-panel-3">
+                <span class="acc-num">03</span><span class="acc-name">Reps &amp; Recipes</span><span class="app-status live">Live</span><span class="acc-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="acc-panel" id="app-panel-3"><div class="acc-inner">
+              <div class="acc-shot a3">
+                <div class="iphone">
+                  <picture>
+                    <source type="image/avif" srcset="images/app-workout.avif">
+                    <source type="image/webp" srcset="images/app-workout.webp">
+                    <img src="images/app-workout.jpg" width="600" height="684" alt="Workout screen: dumbbell bench press warmup with a form photo, a coaching cue and the muscles it works" loading="lazy" decoding="async">
+                  </picture>
+                </div>
+              </div>
+              <div class="acc-body">
+                <p class="body acc-desc">Workouts built around my diet and physical therapy, synced with Oura, plus a week of vegetarian recipes.</p>
+                <p class="app-tags"><span>Claude Code</span><span>Next.js</span><span>Oura</span></p>
+                <!-- Demo build with made-up data and AI switched off. The code repo is private, so there's no Code link.
                  The demo password is NOT in this file: it's in DEMO_PASS in script.js and only shows when someone clicks. -->
-            <p class="app-links"><a href="https://workout-demo-eosin.vercel.app/" target="_blank" rel="noopener">Try the demo ↗</a><button type="button" class="demo-pass" data-demo-pass aria-live="polite">Show password</button></p>
+                <p class="app-links"><a class="t-chip" href="https://workout-demo-eosin.vercel.app/" target="_blank" rel="noopener">Try the demo <span aria-hidden="true">↗</span></a><button type="button" class="t-chip demo-pass" data-demo-pass aria-live="polite">Show password</button></p>
+              </div>
+            </div></div>
           </li>
         </ul>
       </div>
@@ -407,27 +448,12 @@
     </section>
     -->
 
-    <!-- PERSONAL STORY -->
-    <section id="story" class="section">
-      <div class="wrap narrow">
-        <p class="eyebrow">03 — Story</p>
-        <h2 class="h2">How a chemical engineer <em>got here.</em></h2>
-        <div class="prose scroll-lit">
-          <!-- Phrases in <span class="key"> change to the accent colour as they light up on scroll. -->
-          <p>Curiosity is what drives me, and it's behind every turn in this story.</p>
-          <p>I started as a <span class="key">chemical engineer at The Ohio State University</span>, which taught me to break big problems into small ones. That's still how I work. Then I spent three years at <span class="key">Dow Chemical</span>, selling to the C-suite. That's where I learned that customers buy the story, not the spec sheet.</p>
-          <p>To get into tech, I joined Swift Education Systems, an <span class="key">early-stage edtech startup</span>, to run marketing, and grew revenue by repositioning it for a bigger market.</p>
-          <p>An <span class="key">MBA at UCLA Anderson</span> and a product internship at DirecTV pulled me deeper into product. At <span class="key">Salesforce</span> I went from MuleSoft to platform to data and AI, and now I lead marketing for AI agents. What I care about hasn't changed: make the complex obvious, then build a launch process the next team can reuse.</p>
-          <p>I also <span class="key">believe in paying it forward</span>. I got here because people invested in me, so I invest in the people around me: elevating their work, opening doors, and helping them get to their next step.</p>
-        </div>
-      </div>
-    </section>
-
     <!-- LIFE OFF-SCREEN -->
     <section id="offscreen" class="section alt">
       <div class="wrap">
         <p class="eyebrow">04 — Life</p>
-        <h2 class="h2">And what keeps me <em>curious.</em></h2>
+        <h2 class="h2"><em>Curiosity</em> drives me forward.</h2>
+        <p class="body apps-intro scroll-lit">Giving back makes it worthwhile.</p>
         <!-- Photos: 4:5 crops in images/ofs-*. To crossfade a tile between two photos, add a second
              <picture class="ofs-alt"> inside .ofs-media. Reduced-motion visitors see the first one only. -->
         <div class="offscreen-grid">
@@ -452,8 +478,8 @@
             <figcaption><strong>Museums, making art &amp; yoga</strong><span class="muted">Where my creativity recharges, inspired by my surroundings.</span></figcaption>
           </figure>
           <figure class="ofs">
-            <div class="ofs-img p3" role="img" aria-label="Giving back (photo coming soon)"></div>
-            <figcaption><strong>Giving back</strong><span class="muted">Paying it forward at animal shelters and in schools.</span></figcaption>
+            <div class="ofs-img p3" role="img" aria-label="Pay it forward (photo coming soon)"></div>
+            <figcaption><strong>Pay it forward</strong><span class="muted">Passionate about bettering education and reducing animal cruelty.</span></figcaption>
           </figure>
         </div>
       </div>

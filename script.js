@@ -363,6 +363,20 @@
   /* ---------- Demo password: kept out of the HTML, shown (and copied) only on click ---------- */
   // Split so scrapers searching the page or this file for the password string don't find it.
   var DEMO_PASS = ['de', 'mo', '2', '6'];
+  /* Apps accordion: one open at a time */
+  var accItems = document.querySelectorAll('.acc-item');
+  accItems.forEach(function (item) {
+    var head = item.querySelector('.acc-head');
+    head.addEventListener('click', function () {
+      var opening = !item.classList.contains('open');
+      accItems.forEach(function (x) {
+        x.classList.remove('open');
+        x.querySelector('.acc-head').setAttribute('aria-expanded', 'false');
+      });
+      if (opening) { item.classList.add('open'); head.setAttribute('aria-expanded', 'true'); }
+    });
+  });
+
   document.querySelectorAll('[data-demo-pass]').forEach(function (btn) {
     btn.addEventListener('click', function () {
       var pass = DEMO_PASS.join('');
