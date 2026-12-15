@@ -279,7 +279,7 @@ What's in place:
 31. **Simplify pass (Dec 2026, inspired by hiartem.com):**
     - Nav: PS | Work · Talks · Story … Get in touch! | LinkedIn, GitHub icons, theme toggle (icons hide on phones).
     - Hero: big bold name, one sentence ("AI product marketer with 10 years of…"), location line under it; bigger hero cards: My expertise · My experience (Dow → Swift → Salesforce) · My foundation (Ohio State → UCLA logos). My experience links to `#receipts`.
-    - Headlines tell one story: Let's talk results. → And the receipts… → Because I'm a marketer and a builder. → It's how I tell the product story on stage. → How a chemical engineer got here. → And my passions when I log off. → Let's build and market something together.
+    - Headlines tell one story: Let's talk results. → And the receipts… → Because I'm a marketer and a builder. → It's how I tell the product story on stage. → How a chemical engineer got here. → And what keeps me curious. → Let's build and market something together.
     - Results: one intro paragraph (formula sentence lights up peach on scroll via `.scroll-lit`), then 3 stats with one-line explanations. Quote carousel removed. Salesforce pipeline numbers removed (proprietary).
     - Experience: one row per launch with asset chips (Keynote, Demo, Press…); company logos inline after each company; Swift links to swifteducation.com.
     - Keynote titles rewritten in plain language. Phone number removed from the site entirely; only email remains behind the "Email me" button.
