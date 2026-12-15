@@ -363,6 +363,33 @@
   /* ---------- Demo password: kept out of the HTML, shown (and copied) only on click ---------- */
   // Split so scrapers searching the page or this file for the password string don't find it.
   var DEMO_PASS = ['de', 'mo', '2', '6'];
+  /* Hero arcs: cut the connecting line out around each logo, so no logo needs a background box */
+  function maskArcs() {
+    document.querySelectorAll('.arc').forEach(function (arc) {
+      var line = arc.querySelector('.arc-line');
+      if (!line || !line.offsetWidth) return;
+      var w = line.offsetWidth, x0 = line.offsetLeft, stops = [];
+      arc.querySelectorAll('.arc-logo').forEach(function (logo) {
+        var left = logo.parentElement.offsetLeft + logo.offsetLeft - x0;
+        stops.push([Math.max(0, left), Math.min(w, left + logo.offsetWidth)]);
+      });
+      var parts = [], at = 0;
+      stops.forEach(function (s) {
+        if (s[0] > at) parts.push('#000 ' + at + 'px', '#000 ' + s[0] + 'px');
+        parts.push('transparent ' + s[0] + 'px', 'transparent ' + s[1] + 'px');
+        at = s[1];
+      });
+      if (at < w) parts.push('#000 ' + at + 'px', '#000 ' + w + 'px');
+      var g = 'linear-gradient(90deg, ' + parts.join(', ') + ')';
+      line.style.webkitMaskImage = g;
+      line.style.maskImage = g;
+    });
+  }
+  maskArcs();
+  addEventListener('resize', maskArcs);
+  addEventListener('load', maskArcs);
+  if (document.fonts) document.fonts.ready.then(maskArcs);
+
   /* Apps accordion: one open at a time */
   var accItems = document.querySelectorAll('.acc-item');
   accItems.forEach(function (item) {

@@ -298,7 +298,8 @@ html.theme-light .hcard { box-shadow: 0 1.25rem 2.5rem -1.25rem rgb(0 0 0 / .18)
 .arc-stop { position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; gap: .15rem; }
 .arc-stop:first-of-type { align-items: flex-start; text-align: left; }
 .arc-stop.now { align-items: flex-end; text-align: right; }
-.arc-logo { display: grid; place-items: center; height: var(--logo-h); padding-inline: .45rem; background: var(--surface); margin-bottom: .35rem; }
+.arc-logo { display: grid; place-items: center; height: var(--logo-h); padding-inline: .45rem; margin-bottom: .35rem; }
+/* The line behind the logos is cut out around each logo by script.js (maskArcs), so logos need no background box */
 .arc-stop:first-of-type .arc-logo { padding-left: 0; }
 .arc-stop.now .arc-logo { padding-right: 0; }
 .arc-logo img { display: block; width: auto; filter: var(--mono); opacity: .6; transition: filter .35s, opacity .35s, scale .5s var(--spring); }
@@ -308,9 +309,15 @@ html.theme-light .hcard { box-shadow: 0 1.25rem 2.5rem -1.25rem rgb(0 0 0 / .18)
 .arc-logo.a-osu img { filter: grayscale(1); opacity: .8; }
 .a-osu .osu-l, html.theme-light .a-osu .osu-d { display: none; }
 html.theme-light .a-osu .osu-l { display: block; }
-@media (hover: hover) { .hcard:hover .arc-logo.a-osu img { filter: none; opacity: 1; } } .a-ucla img { height: 1.15rem; }
+@media (hover: hover) { .hcard:hover .arc-logo.a-osu img { filter: none; opacity: 1; } } .a-ucla img { height: 1.45rem; }
 .a-dow img { height: 1.1rem; } .a-swift img { height: 1.75rem; filter: none; } .a-sf img { height: 2rem; }
 html.theme-light .a-swift img { filter: invert(1); }
+/* Swift: the colour version (swoops in Swift's own hover colours) fades in over the plain one */
+.a-swift img { grid-area: 1 / 1; }
+.a-swift .sw-hover { opacity: 0; }
+html.theme-light .a-swift .sw-hover { filter: none; }
+.a-swift .sw-l, html.theme-light .a-swift .sw-d { display: none; }
+html.theme-light .a-swift .sw-l { display: block; }
 .arc-stop b { font-size: .7rem; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); font-variant-numeric: tabular-nums; }
 .arc-stop span:last-child { font-size: .78rem; font-weight: 500; color: var(--text); opacity: .75; transition: color .3s, opacity .3s; }
 @media (hover: hover) {
@@ -318,6 +325,8 @@ html.theme-light .a-swift img { filter: invert(1); }
   .hcard:hover .arc-logo img { opacity: 1; scale: 1.06; }
   .hcard:hover .a-dow img, .hcard:hover .a-sf img, .hcard:hover .a-ucla img { filter: none; }
   html.theme-light .hcard:hover .a-swift img { filter: invert(1); }
+  .hcard:hover .a-swift .sw-hover { opacity: 1; }
+  html.theme-light .hcard:hover .a-swift .sw-hover { filter: none; }
   .hcard:hover .arc-stop:nth-of-type(2) img { transition-delay: .3s; }
   .hcard:hover .arc-stop.now img { transition-delay: .65s; }
   .hcard:hover .arc-stop span:last-child { opacity: 1; }
