@@ -396,6 +396,7 @@ html.theme-light :is(#work, #experience, #apps, #talks, #story, #offscreen) { --
 .results .stat-label { color: var(--text); font-size: 1.05rem; font-weight: 500; }
 .stat-label .hl { color: var(--ink); font-weight: 500; }
 .stat-desc { font-size: .95rem; line-height: 1.45; color: var(--muted); }
+.intro p + p { margin-top: .9rem; }
 .stat-link { justify-self: start; align-self: start; margin-top: .6rem; }
 
 /* What I do + how I work, one paragraph under "Let's talk results first." */
@@ -813,6 +814,7 @@ html.js .timeline > li.in .t-links li { opacity: 1; translate: 0 0; transition-d
   .t-name { grid-column: 1; grid-row: 2; }
   .t-row { grid-template-columns: 1fr; }
   .t-row .t-body { grid-column: 1; grid-row: 2; }
+  .t-row .t-name { grid-row: 1; }  /* launch name above its chips */
   .t-arrow { grid-column: 2; grid-row: 1 / span 2; }
 }
 .t-links li.extra:not([hidden]) { animation: link-in .45s var(--ease-out) backwards; animation-delay: calc(var(--j, 0) * .07s); }
